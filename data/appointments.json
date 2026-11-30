@@ -72,6 +72,14 @@
       "role_group": "education_support",
       "first_seen": "2026-11-23"
     },
+    "1540570": {
+      "job_no": "1540570",
+      "school_raw": "Greensborough Secondary Colleg",
+      "position": "Classroom Teacher - Food Technology (Yrs 7-12) & Italian (Yrs 7-10)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-11-30"
+    },
     "1540624": {
       "job_no": "1540624",
       "school_raw": "Altona Green Primary School",
@@ -1760,6 +1768,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1548774": {
+      "job_no": "1548774",
+      "school_raw": "Clyde Secondary College",
+      "position": "Leading Teacher Range 3 - Visual Arts",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-11-30"
+    },
     "1548775": {
       "job_no": "1548775",
       "school_raw": "Cowwarr Primary School",
@@ -2592,6 +2608,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-24"
     },
+    "1550125": {
+      "job_no": "1550125",
+      "school_raw": "Puckapunyal Primary School",
+      "position": "Graduate Classroom Teacher",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-11-30"
+    },
     "1550137": {
       "job_no": "1550137",
       "school_raw": "Copperfield College",
@@ -3088,6 +3112,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-27"
     },
+    "1551611": {
+      "job_no": "1551611",
+      "school_raw": "Greensborough Secondary Colleg",
+      "position": "Learning Specialist Range 3 - Curriculum, Assessment and Reporting",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-11-30"
+    },
     "1551661": {
       "job_no": "1551661",
       "school_raw": "Keysborough Secondary College",
@@ -3215,6 +3247,14 @@
       "classification": "ES2-6",
       "role_group": "education_support",
       "first_seen": "2026-11-26"
+    },
+    "1552387": {
+      "job_no": "1552387",
+      "school_raw": "Mentone Primary School",
+      "position": "Learning Specialist: Teaching & Learning",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-11-30"
     },
     "1552415": {
       "job_no": "1552415",
