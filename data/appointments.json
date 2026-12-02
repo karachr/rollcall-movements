@@ -1032,6 +1032,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1547349": {
+      "job_no": "1547349",
+      "school_raw": "Grovedale College",
+      "position": "Principal-Range 5",
+      "classification": "PR-5",
+      "role_group": "leadership",
+      "first_seen": "2026-12-03"
+    },
     "1547355": {
       "job_no": "1547355",
       "school_raw": "Northern School for Autism",
@@ -2168,6 +2176,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-24"
     },
+    "1549281": {
+      "job_no": "1549281",
+      "school_raw": "Thomastown Secondary College",
+      "position": "Mathematics Years 7-12",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
+    },
     "1549283": {
       "job_no": "1549283",
       "school_raw": "Whittlesea Secondary College",
@@ -2279,6 +2295,14 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-11-26"
+    },
+    "1549404": {
+      "job_no": "1549404",
+      "school_raw": "Gaayip-Yagila Primary School",
+      "position": "Operations, OHS and Policy Manager (Ed Support Level 1-Range 4)",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-03"
     },
     "1549409": {
       "job_no": "1549409",
@@ -2463,6 +2487,14 @@
       "classification": "PR-2",
       "role_group": "leadership",
       "first_seen": "2026-11-28"
+    },
+    "1549732": {
+      "job_no": "1549732",
+      "school_raw": "Benalla P-12 College",
+      "position": "Generalist Primary Teacher - Graduate Teacher Program",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
     },
     "1549734": {
       "job_no": "1549734",
@@ -2728,6 +2760,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-24"
     },
+    "1550140": {
+      "job_no": "1550140",
+      "school_raw": "Moonambel Primary School",
+      "position": "Principal-Range 2",
+      "classification": "PR-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-03"
+    },
     "1550174": {
       "job_no": "1550174",
       "school_raw": "Lake Bolac College",
@@ -2744,6 +2784,14 @@
       "role_group": "education_support",
       "first_seen": "2026-11-28"
     },
+    "1550198": {
+      "job_no": "1550198",
+      "school_raw": "Craigieburn Secondary College",
+      "position": "Assistant Principal-Range 3",
+      "classification": "AP-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-03"
+    },
     "1550230": {
       "job_no": "1550230",
       "school_raw": "St Kilda Primary School",
@@ -2751,6 +2799,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-28"
+    },
+    "1550243": {
+      "job_no": "1550243",
+      "school_raw": "Craigieburn Secondary College",
+      "position": "Assistant Principal-Range 3",
+      "classification": "AP-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-03"
     },
     "1550309": {
       "job_no": "1550309",
@@ -2895,6 +2951,14 @@
       "classification": "AP-2",
       "role_group": "leadership",
       "first_seen": "2026-11-24"
+    },
+    "1550746": {
+      "job_no": "1550746",
+      "school_raw": "Mildura Specialist School",
+      "position": "Principal-Range 4",
+      "classification": "PR-4",
+      "role_group": "leadership",
+      "first_seen": "2026-12-03"
     },
     "1550818": {
       "job_no": "1550818",
@@ -3176,6 +3240,30 @@
       "role_group": "education_support",
       "first_seen": "2026-11-24"
     },
+    "1551241": {
+      "job_no": "1551241",
+      "school_raw": "Alamanda K-9 College",
+      "position": "Assistant Principal-Range 2 - Middle Years of School - Focus on Teaching and Learning/Wellbeing",
+      "classification": "AP-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-03"
+    },
+    "1551247": {
+      "job_no": "1551247",
+      "school_raw": "Alamanda K-9 College",
+      "position": "Assistant Principal-Range 2 - Whole School Timetabling",
+      "classification": "AP-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-03"
+    },
+    "1551256": {
+      "job_no": "1551256",
+      "school_raw": "Alamanda K-9 College",
+      "position": "Assistant Principal-Range 2 - Disability and Inclusion Teaching and Learning",
+      "classification": "AP-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-03"
+    },
     "1551321": {
       "job_no": "1551321",
       "school_raw": "Mossgiel Park Primary School",
@@ -3207,6 +3295,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1551361": {
+      "job_no": "1551361",
+      "school_raw": "Albion Primary School",
+      "position": "Teacher Grad Recruit Program - Primary Generalist",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
     },
     "1551405": {
       "job_no": "1551405",
@@ -3360,6 +3456,22 @@
       "role_group": "education_support",
       "first_seen": "2026-11-26"
     },
+    "1551883": {
+      "job_no": "1551883",
+      "school_raw": "Kurunjang Secondary College",
+      "position": "Leading Teacher Range 3",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
+    },
+    "1551891": {
+      "job_no": "1551891",
+      "school_raw": "Yarrabing Secondary College",
+      "position": "Maths Teacher (Ongoing) - 2027 - New School in Aintree",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
+    },
     "1551947": {
       "job_no": "1551947",
       "school_raw": "Rolling Hills Primary School",
@@ -3455,6 +3567,14 @@
       "classification": "ES2-6",
       "role_group": "education_support",
       "first_seen": "2026-11-26"
+    },
+    "1552363": {
+      "job_no": "1552363",
+      "school_raw": "Wyndham Vale Primary School",
+      "position": "Leading Teacher Range 3 - Disability Inclusion & Wellbeing",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
     },
     "1552387": {
       "job_no": "1552387",
@@ -3584,6 +3704,14 @@
       "role_group": "education_support",
       "first_seen": "2026-11-23"
     },
+    "1552858": {
+      "job_no": "1552858",
+      "school_raw": "Edgars Creek Secondary College",
+      "position": "Leading Teacher - Year 9 Innovations",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
+    },
     "1552897": {
       "job_no": "1552897",
       "school_raw": "Zeerust Primary School",
@@ -3615,6 +3743,38 @@
       "classification": "CLASS2",
       "role_group": "teaching",
       "first_seen": "2026-11-26"
+    },
+    "1553091": {
+      "job_no": "1553091",
+      "school_raw": "Clyde Creek Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
+    },
+    "1553093": {
+      "job_no": "1553093",
+      "school_raw": "Clyde Creek Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
+    },
+    "1553095": {
+      "job_no": "1553095",
+      "school_raw": "Clyde Creek Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
+    },
+    "1553102": {
+      "job_no": "1553102",
+      "school_raw": "Clyde Creek Primary School",
+      "position": "Assistant Principal-Range 3",
+      "classification": "AP-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-03"
     },
     "1553103": {
       "job_no": "1553103",
@@ -3679,6 +3839,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1553549": {
+      "job_no": "1553549",
+      "school_raw": "Glengarry Primary School",
+      "position": "Learning Specialist Range 3",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-03"
     },
     "1553998": {
       "job_no": "1553998",
@@ -3799,6 +3967,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1555310": {
+      "job_no": "1555310",
+      "school_raw": "Northern Bay P-12 College",
+      "position": "Classroom Support - Integration Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-03"
     }
   }
 }
