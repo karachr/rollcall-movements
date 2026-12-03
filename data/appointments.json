@@ -464,6 +464,14 @@
       "role_group": "leadership",
       "first_seen": "2026-11-25"
     },
+    "1544666": {
+      "job_no": "1544666",
+      "school_raw": "Eltham North Primary School",
+      "position": "Principal-Range 4",
+      "classification": "PR-4",
+      "role_group": "leadership",
+      "first_seen": "2026-12-04"
+    },
     "1544743": {
       "job_no": "1544743",
       "school_raw": "Oberon High School",
@@ -2376,6 +2384,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1549531": {
+      "job_no": "1549531",
+      "school_raw": "Rosebud Secondary College",
+      "position": "Graduate Teacher Program - Jnr English",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-04"
+    },
     "1549534": {
       "job_no": "1549534",
       "school_raw": "Blackburn Primary School",
@@ -2487,6 +2503,14 @@
       "classification": "PR-2",
       "role_group": "leadership",
       "first_seen": "2026-11-28"
+    },
+    "1549707": {
+      "job_no": "1549707",
+      "school_raw": "Jells Park Primary School",
+      "position": "Principal-Range 4",
+      "classification": "PR-4",
+      "role_group": "leadership",
+      "first_seen": "2026-12-04"
     },
     "1549732": {
       "job_no": "1549732",
@@ -2872,6 +2896,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1550511": {
+      "job_no": "1550511",
+      "school_raw": "Mill Park Secondary College",
+      "position": "Senior Physics & Maths Classroom Teacher - Ongoing",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-04"
+    },
     "1550547": {
       "job_no": "1550547",
       "school_raw": "Crusoe 7-10 Secondary College",
@@ -2919,6 +2951,14 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-11-24"
+    },
+    "1550660": {
+      "job_no": "1550660",
+      "school_raw": "Marra School",
+      "position": "Special School - Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-04"
     },
     "1550671": {
       "job_no": "1550671",
@@ -3216,6 +3256,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-26"
     },
+    "1551180": {
+      "job_no": "1551180",
+      "school_raw": "Edgars Creek Secondary College",
+      "position": "Maths / Science Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-04"
+    },
     "1551191": {
       "job_no": "1551191",
       "school_raw": "Wallarano Primary School",
@@ -3263,6 +3311,14 @@
       "classification": "AP-2",
       "role_group": "leadership",
       "first_seen": "2026-12-03"
+    },
+    "1551314": {
+      "job_no": "1551314",
+      "school_raw": "Chirnside Park Primary School",
+      "position": "Principal-Range 4",
+      "classification": "PR-4",
+      "role_group": "leadership",
+      "first_seen": "2026-12-04"
     },
     "1551321": {
       "job_no": "1551321",
@@ -3367,6 +3423,22 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-27"
+    },
+    "1551563": {
+      "job_no": "1551563",
+      "school_raw": "Riverbend Primary School",
+      "position": "Where Staff Are Valued and Every Student Matters. ONGOING 2027 Classroom Teacher position",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-04"
+    },
+    "1551578": {
+      "job_no": "1551578",
+      "school_raw": "Templestowe College",
+      "position": "Classroom Teacher - Chinese (FTE 1.0 - Optional 0.8)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-04"
     },
     "1551580": {
       "job_no": "1551580",
@@ -3480,6 +3552,22 @@
       "role_group": "leadership",
       "first_seen": "2026-11-28"
     },
+    "1551980": {
+      "job_no": "1551980",
+      "school_raw": "Mickleham Secondary College",
+      "position": "Leading Teacher - Year 8 Coordinator",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-04"
+    },
+    "1551991": {
+      "job_no": "1551991",
+      "school_raw": "Mickleham Secondary College",
+      "position": "Assistant Principal - Range 1 Leader Junior School",
+      "classification": "AP-1",
+      "role_group": "leadership",
+      "first_seen": "2026-12-04"
+    },
     "1552003": {
       "job_no": "1552003",
       "school_raw": "Cranbourne South Primary Sch",
@@ -3495,6 +3583,14 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-11-26"
+    },
+    "1552019": {
+      "job_no": "1552019",
+      "school_raw": "Mickleham Secondary College",
+      "position": "Leading Teacher - Engagement",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-04"
     },
     "1552065": {
       "job_no": "1552065",
@@ -3551,6 +3647,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-27"
+    },
+    "1552304": {
+      "job_no": "1552304",
+      "school_raw": "Rowville Secondary College",
+      "position": "Senior Mathematics",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-04"
     },
     "1552335": {
       "job_no": "1552335",
@@ -3640,6 +3744,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1552535": {
+      "job_no": "1552535",
+      "school_raw": "Glen Huntly Primary School",
+      "position": "Learning Specialist Range 3 - ENGLISH",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-04"
+    },
     "1552556": {
       "job_no": "1552556",
       "school_raw": "Gleneagles Secondary College",
@@ -3719,6 +3831,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-27"
+    },
+    "1552918": {
+      "job_no": "1552918",
+      "school_raw": "Riverbend Primary School",
+      "position": "Where Staff Are Valued and Every Student Matters. ONGOING 2027 Classroom Teacher position",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-04"
     },
     "1552928": {
       "job_no": "1552928",
