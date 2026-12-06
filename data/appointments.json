@@ -440,6 +440,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1544285": {
+      "job_no": "1544285",
+      "school_raw": "Panton Hill Primary School",
+      "position": "Principal-Range 3",
+      "classification": "PR-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-06"
+    },
     "1544536": {
       "job_no": "1544536",
       "school_raw": "Canterbury Girls Sec. College",
@@ -2512,6 +2520,14 @@
       "role_group": "leadership",
       "first_seen": "2026-12-04"
     },
+    "1549709": {
+      "job_no": "1549709",
+      "school_raw": "Healesville High School",
+      "position": "Principal-Range 4",
+      "classification": "PR-4",
+      "role_group": "leadership",
+      "first_seen": "2026-12-06"
+    },
     "1549732": {
       "job_no": "1549732",
       "school_raw": "Benalla P-12 College",
@@ -2647,6 +2663,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1549916": {
+      "job_no": "1549916",
+      "school_raw": "Hume Valley School",
+      "position": "Leading Teacher - Subschool Leader",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
     },
     "1549922": {
       "job_no": "1549922",
@@ -3032,6 +3056,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1550852": {
+      "job_no": "1550852",
+      "school_raw": "Northern Bay P-12 College",
+      "position": "Leading Teacher - Learning Community Leader - P-8",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
     "1550857": {
       "job_no": "1550857",
       "school_raw": "Skye Primary School",
@@ -3111,6 +3143,22 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-01"
+    },
+    "1550913": {
+      "job_no": "1550913",
+      "school_raw": "Drouin Secondary College",
+      "position": "Classroom Teacher 1- PHYSICAL EDUCATION",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
+    "1550914": {
+      "job_no": "1550914",
+      "school_raw": "Drouin Secondary College",
+      "position": "Classroom Teacher 1- PHYSICAL EDUCATION",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
     },
     "1550923": {
       "job_no": "1550923",
@@ -3312,6 +3360,14 @@
       "role_group": "leadership",
       "first_seen": "2026-12-03"
     },
+    "1551287": {
+      "job_no": "1551287",
+      "school_raw": "Seymour College",
+      "position": "Classroom Teacher - Secondary Maths Yrs 7-12",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
     "1551314": {
       "job_no": "1551314",
       "school_raw": "Chirnside Park Primary School",
@@ -3376,6 +3432,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-24"
     },
+    "1551449": {
+      "job_no": "1551449",
+      "school_raw": "Wyndham Central Secondary Col",
+      "position": "Disability and Inclusion Leading Teacher",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
     "1551482": {
       "job_no": "1551482",
       "school_raw": "Ngayuk College",
@@ -3400,6 +3464,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-26"
     },
+    "1551529": {
+      "job_no": "1551529",
+      "school_raw": "Lalor Primary School",
+      "position": "Administration Support",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-06"
+    },
     "1551532": {
       "job_no": "1551532",
       "school_raw": "Greenvale Secondary College",
@@ -3407,6 +3479,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1551536": {
+      "job_no": "1551536",
+      "school_raw": "Trafalgar High School",
+      "position": "Facilities Support",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-06"
     },
     "1551546": {
       "job_no": "1551546",
@@ -3472,6 +3552,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-30"
     },
+    "1551658": {
+      "job_no": "1551658",
+      "school_raw": "Marra School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
     "1551661": {
       "job_no": "1551661",
       "school_raw": "Keysborough Secondary College",
@@ -3487,6 +3575,30 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-23"
+    },
+    "1551674": {
+      "job_no": "1551674",
+      "school_raw": "Barramayil Primary School",
+      "position": "Classroom Teacher **NEW SCHOOL IN AINTREE - opening 2027**",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
+    "1551747": {
+      "job_no": "1551747",
+      "school_raw": "Chandler Park Primary School",
+      "position": "Business Manager",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-06"
+    },
+    "1551832": {
+      "job_no": "1551832",
+      "school_raw": "Kerribana Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
     },
     "1551833": {
       "job_no": "1551833",
@@ -3624,6 +3736,30 @@
       "role_group": "teaching",
       "first_seen": "2026-11-27"
     },
+    "1552242": {
+      "job_no": "1552242",
+      "school_raw": "Berwick Secondary College",
+      "position": "Physical Education / Health / VCE VM Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
+    "1552245": {
+      "job_no": "1552245",
+      "school_raw": "Berwick Secondary College",
+      "position": "English / Media Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
+    "1552247": {
+      "job_no": "1552247",
+      "school_raw": "Berwick Secondary College",
+      "position": "Health / Physical Education Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
     "1552270": {
       "job_no": "1552270",
       "school_raw": "Knox Park Primary School",
@@ -3687,6 +3823,14 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-11-30"
+    },
+    "1552408": {
+      "job_no": "1552408",
+      "school_raw": "Umarkoo Primary School",
+      "position": "Generalist Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
     },
     "1552415": {
       "job_no": "1552415",
@@ -3848,6 +3992,22 @@
       "role_group": "education_support",
       "first_seen": "2026-11-23"
     },
+    "1552935": {
+      "job_no": "1552935",
+      "school_raw": "Alfredton Primary School",
+      "position": "Classroom Teacher - Ongoing",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
+    "1552976": {
+      "job_no": "1552976",
+      "school_raw": "Port Melbourne Sec College",
+      "position": "Facilities Manager: Full-time, Ongoing",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-06"
+    },
     "1552977": {
       "job_no": "1552977",
       "school_raw": "Somerville Secondary College",
@@ -3912,6 +4072,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1553188": {
+      "job_no": "1553188",
+      "school_raw": "Mickleham Secondary College",
+      "position": "Classroom Teacher - Music / Performing Arts **2027 Start**",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
     "1553261": {
       "job_no": "1553261",
       "school_raw": "Riverwalk Primary School",
@@ -3936,6 +4104,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1553425": {
+      "job_no": "1553425",
+      "school_raw": "Karwan Primary School",
+      "position": "2027 Ongoing Teacher Position at Karwan Primary School",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
     "1553473": {
       "job_no": "1553473",
       "school_raw": "Keelonith Primary School",
@@ -3952,6 +4128,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1553505": {
+      "job_no": "1553505",
+      "school_raw": "MacRobertson Girls High School",
+      "position": "Classroom Teacher - Yrs 9-12 Physical Education and Health_1.0_Ongoing",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
     "1553542": {
       "job_no": "1553542",
       "school_raw": "Binap Primary School",
@@ -3967,6 +4151,22 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-12-03"
+    },
+    "1553784": {
+      "job_no": "1553784",
+      "school_raw": "Edenbrook Secondary College",
+      "position": "2027 Classroom Teacher - Art 1.0 EFT Ongoing",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
+    },
+    "1553885": {
+      "job_no": "1553885",
+      "school_raw": "Exford Primary School",
+      "position": "Leading Teacher Range 3",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-06"
     },
     "1553998": {
       "job_no": "1553998",
@@ -4095,6 +4295,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-03"
+    },
+    "1555338": {
+      "job_no": "1555338",
+      "school_raw": "Sunbury Heights Primary School",
+      "position": "Administration Support",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-06"
     }
   }
 }
