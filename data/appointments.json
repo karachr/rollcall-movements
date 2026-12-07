@@ -3656,6 +3656,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-03"
     },
+    "1551904": {
+      "job_no": "1551904",
+      "school_raw": "William Ruthven Sec. College",
+      "position": "Learning Specialist Range 3-Instructional Leader",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-07"
+    },
     "1551947": {
       "job_no": "1551947",
       "school_raw": "Rolling Hills Primary School",
@@ -3944,6 +3952,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-26"
     },
+    "1552620": {
+      "job_no": "1552620",
+      "school_raw": "Hampton Park Secondary College",
+      "position": "Business Manager",
+      "classification": "ES1-5",
+      "role_group": "education_support",
+      "first_seen": "2026-12-07"
+    },
     "1552649": {
       "job_no": "1552649",
       "school_raw": "Seymour College",
@@ -4016,6 +4032,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1552979": {
+      "job_no": "1552979",
+      "school_raw": "William Ruthven Sec. College",
+      "position": "VCE Psychology Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-07"
+    },
     "1553048": {
       "job_no": "1553048",
       "school_raw": "Welshpool & District Primary S",
@@ -4047,6 +4071,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-03"
+    },
+    "1553100": {
+      "job_no": "1553100",
+      "school_raw": "Healesville High School",
+      "position": "LT Teaching Learning and Wellbeing",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-07"
     },
     "1553102": {
       "job_no": "1553102",
@@ -4159,6 +4191,22 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-06"
+    },
+    "1553831": {
+      "job_no": "1553831",
+      "school_raw": "Kororoit Creek Primary School",
+      "position": "Graduate Teacher Program",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-07"
+    },
+    "1553832": {
+      "job_no": "1553832",
+      "school_raw": "Kororoit Creek Primary School",
+      "position": "Graduate Teacher Program",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-07"
     },
     "1553885": {
       "job_no": "1553885",
