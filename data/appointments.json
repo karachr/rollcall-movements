@@ -48,6 +48,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-24"
     },
+    "1539374": {
+      "job_no": "1539374",
+      "school_raw": "Karwan Primary School",
+      "position": "Help Shape Bright Futures - Become an Integration Aide at Karwan Primary School",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-08"
+    },
     "1539375": {
       "job_no": "1539375",
       "school_raw": "Walcom Ngarrwa Secondary Coll",
@@ -55,6 +63,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1539378": {
+      "job_no": "1539378",
+      "school_raw": "Karwan Primary School",
+      "position": "Help Shape Bright Futures - Become an Integration Aide at Karwan Primary School",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-08"
     },
     "1539832": {
       "job_no": "1539832",
@@ -95,6 +111,14 @@
       "classification": "AP-3",
       "role_group": "leadership",
       "first_seen": "2026-11-23"
+    },
+    "1540848": {
+      "job_no": "1540848",
+      "school_raw": "Ballarat High School",
+      "position": "Assistant Principal Years 10, 11 & 12 Sub School",
+      "classification": "AP-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-08"
     },
     "1540960": {
       "job_no": "1540960",
@@ -271,6 +295,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1543075": {
+      "job_no": "1543075",
+      "school_raw": "Sunshine College",
+      "position": "Interpreter of the Deaf - 0.6tfe",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-08"
     },
     "1543190": {
       "job_no": "1543190",
@@ -887,6 +919,14 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1547094": {
+      "job_no": "1547094",
+      "school_raw": "Traralgon College",
+      "position": "PE and Health Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
     },
     "1547098": {
       "job_no": "1547098",
@@ -2152,6 +2192,14 @@
       "role_group": "leadership",
       "first_seen": "2026-11-23"
     },
+    "1549206": {
+      "job_no": "1549206",
+      "school_raw": "Ararat West Primary School",
+      "position": "Leading Teacher - Wellbeing, behaviour support",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
     "1549219": {
       "job_no": "1549219",
       "school_raw": "Murrum Primary School",
@@ -2239,6 +2287,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1549347": {
+      "job_no": "1549347",
+      "school_raw": "Mickleham Secondary College",
+      "position": "Classroom Teacher - Spanish **2027 Start**",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
     },
     "1549353": {
       "job_no": "1549353",
@@ -2392,6 +2448,22 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1549514": {
+      "job_no": "1549514",
+      "school_raw": "Parkville College",
+      "position": "Leading Teacher - Parkville",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
+    "1549515": {
+      "job_no": "1549515",
+      "school_raw": "Parkville College",
+      "position": "Leading Teacher - Parkville",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
     "1549531": {
       "job_no": "1549531",
       "school_raw": "Rosebud Secondary College",
@@ -2527,6 +2599,14 @@
       "classification": "PR-4",
       "role_group": "leadership",
       "first_seen": "2026-12-06"
+    },
+    "1549710": {
+      "job_no": "1549710",
+      "school_raw": "Clifton Hill Primary School",
+      "position": "Integration Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-08"
     },
     "1549732": {
       "job_no": "1549732",
@@ -2736,6 +2816,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1550045": {
+      "job_no": "1550045",
+      "school_raw": "Wirrigirri Primary School",
+      "position": "Physical Education (PE) Teacher - Ongoing (Full-time or 0.8 FTE)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
     "1550049": {
       "job_no": "1550049",
       "school_raw": "Broadmeadows Valley PS",
@@ -2871,6 +2959,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1550337": {
+      "job_no": "1550337",
+      "school_raw": "Richmond High School",
+      "position": "2027 VCE English Teacher Ongoing 1.0 FTE",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
     },
     "1550362": {
       "job_no": "1550362",
@@ -3360,6 +3456,14 @@
       "role_group": "leadership",
       "first_seen": "2026-12-03"
     },
+    "1551284": {
+      "job_no": "1551284",
+      "school_raw": "Kalianna School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
     "1551287": {
       "job_no": "1551287",
       "school_raw": "Seymour College",
@@ -3383,6 +3487,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-23"
+    },
+    "1551326": {
+      "job_no": "1551326",
+      "school_raw": "Maffra Secondary College",
+      "position": "Mental Health Practitioner",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-08"
     },
     "1551340": {
       "job_no": "1551340",
@@ -3439,6 +3551,22 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-12-06"
+    },
+    "1551465": {
+      "job_no": "1551465",
+      "school_raw": "Manifold Heights Primary Schl",
+      "position": "Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-08"
+    },
+    "1551467": {
+      "job_no": "1551467",
+      "school_raw": "Manifold Heights Primary Schl",
+      "position": "Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-08"
     },
     "1551482": {
       "job_no": "1551482",
@@ -3744,6 +3872,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-27"
     },
+    "1552240": {
+      "job_no": "1552240",
+      "school_raw": "Port Melbourne Sec College",
+      "position": "Mathematics Classroom Teacher: Full time, ongoing",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
     "1552242": {
       "job_no": "1552242",
       "school_raw": "Berwick Secondary College",
@@ -3919,6 +4055,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1552570": {
+      "job_no": "1552570",
+      "school_raw": "Frankston Special Dev School",
+      "position": "Speech Therapist Special Education",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-08"
     },
     "1552574": {
       "job_no": "1552574",
@@ -4104,6 +4248,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1553157": {
+      "job_no": "1553157",
+      "school_raw": "Upwey High School",
+      "position": "Maths and Digital Technology Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
     "1553188": {
       "job_no": "1553188",
       "school_raw": "Mickleham Secondary College",
@@ -4111,6 +4263,22 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-06"
+    },
+    "1553205": {
+      "job_no": "1553205",
+      "school_raw": "Keysborough Secondary College",
+      "position": "Art Teacher *Ongoing*",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
+    "1553236": {
+      "job_no": "1553236",
+      "school_raw": "Portarlington Primary School",
+      "position": "Graduate Teacher Program",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
     },
     "1553261": {
       "job_no": "1553261",
@@ -4144,6 +4312,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-06"
     },
+    "1553445": {
+      "job_no": "1553445",
+      "school_raw": "Northcote High School",
+      "position": "2027 Learning Specialist- Numeracy",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
     "1553473": {
       "job_no": "1553473",
       "school_raw": "Keelonith Primary School",
@@ -4168,6 +4344,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-06"
     },
+    "1553535": {
+      "job_no": "1553535",
+      "school_raw": "Centre for Higher Ed Studies",
+      "position": "AV and IT Support Technician",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-08"
+    },
     "1553542": {
       "job_no": "1553542",
       "school_raw": "Binap Primary School",
@@ -4183,6 +4367,14 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-12-03"
+    },
+    "1553768": {
+      "job_no": "1553768",
+      "school_raw": "Victoria University SC",
+      "position": "Humanities - Classroom Teacher START 2026",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
     },
     "1553784": {
       "job_no": "1553784",
@@ -4351,6 +4543,38 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-06"
+    },
+    "1555769": {
+      "job_no": "1555769",
+      "school_raw": "Keysborough Secondary College",
+      "position": "English Teacher 7-12",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
+    "1556365": {
+      "job_no": "1556365",
+      "school_raw": "Whittlesea Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
+    },
+    "1556551": {
+      "job_no": "1556551",
+      "school_raw": "Latrobe Special Developmnt Sch",
+      "position": "Special School Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-08"
+    },
+    "1556567": {
+      "job_no": "1556567",
+      "school_raw": "Victoria University SC",
+      "position": "Classroom Teacher - Science ONGOING",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-08"
     }
   }
 }
