@@ -352,6 +352,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1543725": {
+      "job_no": "1543725",
+      "school_raw": "Walcom Ngarrwa Secondary Coll",
+      "position": "Design Technology Teacher & any other method",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
     "1543787": {
       "job_no": "1543787",
       "school_raw": "Hamlyn Views School",
@@ -648,6 +656,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1546143": {
+      "job_no": "1546143",
+      "school_raw": "Mildura South Primary School",
+      "position": "Graduate Teacher",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
     "1546144": {
       "job_no": "1546144",
       "school_raw": "Mildura South Primary School",
@@ -871,6 +887,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-23"
+    },
+    "1546994": {
+      "job_no": "1546994",
+      "school_raw": "Balwyn High School",
+      "position": "Graduate Teacher Program_ Science 7-12",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
     },
     "1547002": {
       "job_no": "1547002",
@@ -2680,6 +2704,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1549813": {
+      "job_no": "1549813",
+      "school_raw": "Manor Lakes P-12 College",
+      "position": "Mathematics & Science Secondary Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
     "1549824": {
       "job_no": "1549824",
       "school_raw": "Manor Lakes P-12 College",
@@ -3016,6 +3048,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1550508": {
+      "job_no": "1550508",
+      "school_raw": "Craigieburn Secondary College",
+      "position": "Pathways and Transitions Leading Teacher",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
     "1550511": {
       "job_no": "1550511",
       "school_raw": "Mill Park Secondary College",
@@ -3023,6 +3063,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-04"
+    },
+    "1550518": {
+      "job_no": "1550518",
+      "school_raw": "Craigieburn Secondary College",
+      "position": "Student High Ability Practice Leading Teacher",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
     },
     "1550547": {
       "job_no": "1550547",
@@ -3159,6 +3207,14 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-12-06"
+    },
+    "1550854": {
+      "job_no": "1550854",
+      "school_raw": "Northern Bay P-12 College",
+      "position": "Leading Teacher - Learning Community Leader - P-8",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
     },
     "1550857": {
       "job_no": "1550857",
@@ -3480,6 +3536,14 @@
       "role_group": "leadership",
       "first_seen": "2026-12-04"
     },
+    "1551318": {
+      "job_no": "1551318",
+      "school_raw": "Serpell Primary School",
+      "position": "Principal-Range 5",
+      "classification": "PR-5",
+      "role_group": "leadership",
+      "first_seen": "2026-12-09"
+    },
     "1551321": {
       "job_no": "1551321",
       "school_raw": "Mossgiel Park Primary School",
@@ -3544,6 +3608,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-24"
     },
+    "1551432": {
+      "job_no": "1551432",
+      "school_raw": "Buckley Park College",
+      "position": "2027 College Librarian - ONGOING",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-09"
+    },
     "1551449": {
       "job_no": "1551449",
       "school_raw": "Wyndham Central Secondary Col",
@@ -3560,6 +3632,14 @@
       "role_group": "education_support",
       "first_seen": "2026-12-08"
     },
+    "1551466": {
+      "job_no": "1551466",
+      "school_raw": "Manifold Heights Primary Schl",
+      "position": "Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-09"
+    },
     "1551467": {
       "job_no": "1551467",
       "school_raw": "Manifold Heights Primary Schl",
@@ -3567,6 +3647,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-08"
+    },
+    "1551468": {
+      "job_no": "1551468",
+      "school_raw": "Manifold Heights Primary Schl",
+      "position": "Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-09"
     },
     "1551482": {
       "job_no": "1551482",
@@ -3591,6 +3679,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-26"
+    },
+    "1551519": {
+      "job_no": "1551519",
+      "school_raw": "Noble Park English Language Sc",
+      "position": "Mental Health Practitioner 0.4FTE Cranbourne campus",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-09"
     },
     "1551529": {
       "job_no": "1551529",
@@ -3711,6 +3807,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-06"
+    },
+    "1551743": {
+      "job_no": "1551743",
+      "school_raw": "Herne Hill Primary School",
+      "position": "Business Manager",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-09"
     },
     "1551747": {
       "job_no": "1551747",
@@ -3944,6 +4048,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1552340": {
+      "job_no": "1552340",
+      "school_raw": "Balambalam Primary School",
+      "position": "2027 Integration Aide - Part-time (25 hours/week)",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-09"
+    },
     "1552351": {
       "job_no": "1552351",
       "school_raw": "Pakenham Secondary College",
@@ -4112,6 +4224,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1552773": {
+      "job_no": "1552773",
+      "school_raw": "Ngarri Primary School",
+      "position": "2027 Classroom Teacher Located in Manor Lakes",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
     "1552778": {
       "job_no": "1552778",
       "school_raw": "Apollo Bay P-12 College",
@@ -4136,6 +4256,22 @@
       "role_group": "education_support",
       "first_seen": "2026-11-27"
     },
+    "1552908": {
+      "job_no": "1552908",
+      "school_raw": "Wollert Secondary College",
+      "position": "Classroom Teacher - Humanities plus another method (1)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
+    "1552909": {
+      "job_no": "1552909",
+      "school_raw": "Wollert Secondary College",
+      "position": "Classroom Teacher - Humanities plus another method (2)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
     "1552918": {
       "job_no": "1552918",
       "school_raw": "Riverbend Primary School",
@@ -4143,6 +4279,30 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-04"
+    },
+    "1552920": {
+      "job_no": "1552920",
+      "school_raw": "Wollert Secondary College",
+      "position": "Classroom Teacher - Maths plus another method (1)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
+    "1552921": {
+      "job_no": "1552921",
+      "school_raw": "Wollert Secondary College",
+      "position": "Classroom Teacher - Maths plus another method (2)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
+    "1552926": {
+      "job_no": "1552926",
+      "school_raw": "Wollert Secondary College",
+      "position": "Classroom Teacher - Science plus another method",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
     },
     "1552928": {
       "job_no": "1552928",
@@ -4304,6 +4464,22 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1553371": {
+      "job_no": "1553371",
+      "school_raw": "Elevation Secondary College",
+      "position": "2027 - Learning Specialist - PE/Health and PLCs",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
+    "1553419": {
+      "job_no": "1553419",
+      "school_raw": "Lightning Reef Primary School",
+      "position": "Learning Specialist 3- ENGLISH & EAL",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
     "1553425": {
       "job_no": "1553425",
       "school_raw": "Karwan Primary School",
@@ -4368,6 +4544,30 @@
       "role_group": "teaching",
       "first_seen": "2026-12-03"
     },
+    "1553630": {
+      "job_no": "1553630",
+      "school_raw": "University High School",
+      "position": "HR Support and Office Administration",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-09"
+    },
+    "1553668": {
+      "job_no": "1553668",
+      "school_raw": "Wyndham Vale Primary School",
+      "position": "Generalist Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
+    "1553669": {
+      "job_no": "1553669",
+      "school_raw": "Wyndham Vale Primary School",
+      "position": "Generalist Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
     "1553768": {
       "job_no": "1553768",
       "school_raw": "Victoria University SC",
@@ -4375,6 +4575,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-08"
+    },
+    "1553780": {
+      "job_no": "1553780",
+      "school_raw": "Edenbrook Secondary College",
+      "position": "2027 Classroom Teacher - English/Humanities 1.0 EFT Ongoing",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
     },
     "1553784": {
       "job_no": "1553784",
@@ -4423,6 +4631,54 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-24"
+    },
+    "1554172": {
+      "job_no": "1554172",
+      "school_raw": "Thornhill Park Primary School",
+      "position": "Business Manager",
+      "classification": "ES1-5",
+      "role_group": "education_support",
+      "first_seen": "2026-12-09"
+    },
+    "1554220": {
+      "job_no": "1554220",
+      "school_raw": "Niddrie Autistic School",
+      "position": "Classroom Teacher - 2 Year Full Time - East Keilor or Niddrie Campus",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
+    "1554222": {
+      "job_no": "1554222",
+      "school_raw": "Niddrie Autistic School",
+      "position": "Classroom Teacher - 2 Year 0.6 time fraction - must work Fridays - Multi Campus School",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
+    "1554255": {
+      "job_no": "1554255",
+      "school_raw": "Niddrie Autistic School",
+      "position": "Teacher Support 0.97 time fraction 5 days/week - Multi Campus - Niddrie and Keilor East",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-09"
+    },
+    "1554402": {
+      "job_no": "1554402",
+      "school_raw": "Dorset Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
+    "1554421": {
+      "job_no": "1554421",
+      "school_raw": "Beechworth Primary School",
+      "position": "Graduate Teacher Program",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
     },
     "1554438": {
       "job_no": "1554438",
@@ -4504,6 +4760,14 @@
       "role_group": "education_support",
       "first_seen": "2026-11-28"
     },
+    "1554905": {
+      "job_no": "1554905",
+      "school_raw": "Northern Bay P-12 College",
+      "position": "Classroom Support - Integration Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-09"
+    },
     "1554906": {
       "job_no": "1554906",
       "school_raw": "Northern Bay P-12 College",
@@ -4552,6 +4816,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-08"
     },
+    "1555923": {
+      "job_no": "1555923",
+      "school_raw": "Somerville Secondary College",
+      "position": "Technology Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
+    },
     "1556365": {
       "job_no": "1556365",
       "school_raw": "Whittlesea Primary School",
@@ -4559,6 +4831,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-08"
+    },
+    "1556411": {
+      "job_no": "1556411",
+      "school_raw": "Somerville Secondary College",
+      "position": "Graduate Math Teacher",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-09"
     },
     "1556551": {
       "job_no": "1556551",
