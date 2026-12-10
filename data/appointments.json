@@ -168,6 +168,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1541619": {
+      "job_no": "1541619",
+      "school_raw": "Parkville College",
+      "position": "Classroom Teacher VET Music - Malmsbury $9,000 Incentive Offer!",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
+    },
     "1541631": {
       "job_no": "1541631",
       "school_raw": "Lakes Entrance Primary School",
@@ -520,6 +528,14 @@
       "role_group": "leadership",
       "first_seen": "2026-12-04"
     },
+    "1544714": {
+      "job_no": "1544714",
+      "school_raw": "Mount Eliza North Primary Sch",
+      "position": "Learning Specialist 3 - Curriculum and Assessment F-6",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
+    },
     "1544743": {
       "job_no": "1544743",
       "school_raw": "Oberon High School",
@@ -535,6 +551,14 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-11-24"
+    },
+    "1544789": {
+      "job_no": "1544789",
+      "school_raw": "Mount Eliza North Primary Sch",
+      "position": "Learning Specialist 3 - Curriculum and Assessment F-6",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
     },
     "1544792": {
       "job_no": "1544792",
@@ -1176,6 +1200,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1547440": {
+      "job_no": "1547440",
+      "school_raw": "Lara Lake Primary School",
+      "position": "Principal-Range 5",
+      "classification": "PR-5",
+      "role_group": "leadership",
+      "first_seen": "2026-12-10"
+    },
     "1547462": {
       "job_no": "1547462",
       "school_raw": "Ascot Vale Heights School",
@@ -1199,6 +1231,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1547526": {
+      "job_no": "1547526",
+      "school_raw": "Rosanna Golf Links Primary Sch",
+      "position": "Graduate Teacher Program",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
     },
     "1547557": {
       "job_no": "1547557",
@@ -1471,6 +1511,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-23"
+    },
+    "1548146": {
+      "job_no": "1548146",
+      "school_raw": "Parkville College",
+      "position": "Classroom Teacher Generalist - Parkville",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
     },
     "1548155": {
       "job_no": "1548155",
@@ -2039,6 +2087,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1548972": {
+      "job_no": "1548972",
+      "school_raw": "Nthn Collge of Arts Technlgy",
+      "position": "Disability Inclusion Coordinator",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-10"
     },
     "1548976": {
       "job_no": "1548976",
@@ -2896,6 +2952,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-24"
     },
+    "1550106": {
+      "job_no": "1550106",
+      "school_raw": "Sale & District Specialist Sch",
+      "position": "Graduate Teacher",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
+    },
     "1550120": {
       "job_no": "1550120",
       "school_raw": "Thomastown Meadows Primary Sch",
@@ -3007,6 +3071,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1550390": {
+      "job_no": "1550390",
+      "school_raw": "Ascot Vale Heights School",
+      "position": "Learning Specialist: Respectful Relationships and Student Voice - Ascot Vale",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
     },
     "1550423": {
       "job_no": "1550423",
@@ -3528,6 +3600,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-06"
     },
+    "1551307": {
+      "job_no": "1551307",
+      "school_raw": "Ashwood High School",
+      "position": "Principal-Range 5",
+      "classification": "PR-5",
+      "role_group": "leadership",
+      "first_seen": "2026-12-10"
+    },
     "1551314": {
       "job_no": "1551314",
       "school_raw": "Chirnside Park Primary School",
@@ -3808,6 +3888,22 @@
       "role_group": "teaching",
       "first_seen": "2026-12-06"
     },
+    "1551676": {
+      "job_no": "1551676",
+      "school_raw": "Nthn Collge of Arts Technlgy",
+      "position": "Theatre Studies & English Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
+    },
+    "1551681": {
+      "job_no": "1551681",
+      "school_raw": "Nthn Collge of Arts Technlgy",
+      "position": "Teacher Aide - Additional Learning Needs",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-10"
+    },
     "1551743": {
       "job_no": "1551743",
       "school_raw": "Herne Hill Primary School",
@@ -3823,6 +3919,14 @@
       "classification": "ES1-4",
       "role_group": "education_support",
       "first_seen": "2026-12-06"
+    },
+    "1551818": {
+      "job_no": "1551818",
+      "school_raw": "Eastbourne Primary School",
+      "position": "Principal-Range 4",
+      "classification": "PR-4",
+      "role_group": "leadership",
+      "first_seen": "2026-12-10"
     },
     "1551832": {
       "job_no": "1551832",
@@ -3903,6 +4007,14 @@
       "classification": "AP-1",
       "role_group": "leadership",
       "first_seen": "2026-11-28"
+    },
+    "1551954": {
+      "job_no": "1551954",
+      "school_raw": "Mirboo North Primary School",
+      "position": "Principal-Range 3",
+      "classification": "PR-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-10"
     },
     "1551980": {
       "job_no": "1551980",
@@ -4055,6 +4167,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-09"
+    },
+    "1552341": {
+      "job_no": "1552341",
+      "school_raw": "Balambalam Primary School",
+      "position": "2027 Integration Aide - Part-time (25 hours/week)",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-10"
     },
     "1552351": {
       "job_no": "1552351",
@@ -4223,6 +4343,14 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1552770": {
+      "job_no": "1552770",
+      "school_raw": "Djirri Djirri School",
+      "position": "Inclusion Outreach Coach",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
     },
     "1552773": {
       "job_no": "1552773",
@@ -4432,6 +4560,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-08"
     },
+    "1553212": {
+      "job_no": "1553212",
+      "school_raw": "Broadmeadows Special Develop.",
+      "position": "Learning Specialist - Building Capacity Leader",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
+    },
     "1553236": {
       "job_no": "1553236",
       "school_raw": "Portarlington Primary School",
@@ -4536,6 +4672,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1553543": {
+      "job_no": "1553543",
+      "school_raw": "Ballarat High School",
+      "position": "Classroom Teacher Music including VCE (0.8 time fraction negotiable)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
+    },
     "1553549": {
       "job_no": "1553549",
       "school_raw": "Glengarry Primary School",
@@ -4567,6 +4711,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-09"
+    },
+    "1553716": {
+      "job_no": "1553716",
+      "school_raw": "Glenroy Central Primary School",
+      "position": "Assistant Principal-Range 1",
+      "classification": "AP-1",
+      "role_group": "leadership",
+      "first_seen": "2026-12-10"
     },
     "1553768": {
       "job_no": "1553768",
@@ -4648,6 +4800,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-09"
     },
+    "1554221": {
+      "job_no": "1554221",
+      "school_raw": "Niddrie Autistic School",
+      "position": "Classroom Teacher - 2 Year 0.6 time fraction- must work Fridays - Multi Campus School",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
+    },
     "1554222": {
       "job_no": "1554222",
       "school_raw": "Niddrie Autistic School",
@@ -4703,6 +4863,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1554585": {
+      "job_no": "1554585",
+      "school_raw": "Foster Primary School",
+      "position": "Assistant Principal-Range 1",
+      "classification": "AP-1",
+      "role_group": "leadership",
+      "first_seen": "2026-12-10"
     },
     "1554640": {
       "job_no": "1554640",
@@ -4824,6 +4992,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-09"
     },
+    "1555967": {
+      "job_no": "1555967",
+      "school_raw": "Dimboola Primary School",
+      "position": "Classroom Teacher Range 2",
+      "classification": "CLASS2",
+      "role_group": "teaching",
+      "first_seen": "2026-12-10"
+    },
     "1556365": {
       "job_no": "1556365",
       "school_raw": "Whittlesea Primary School",
@@ -4855,6 +5031,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-08"
+    },
+    "1556630": {
+      "job_no": "1556630",
+      "school_raw": "Greenhills Primary School",
+      "position": "Integration Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-10"
     }
   }
 }
