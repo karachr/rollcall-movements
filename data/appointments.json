@@ -128,6 +128,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1541147": {
+      "job_no": "1541147",
+      "school_raw": "The Patch Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
+    },
     "1541301": {
       "job_no": "1541301",
       "school_raw": "Balambalam Primary School",
@@ -2432,6 +2440,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1549373": {
+      "job_no": "1549373",
+      "school_raw": "Gaayip-Yagila Primary School",
+      "position": "Administration Assistant - General (Mickleham)",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
+    },
     "1549382": {
       "job_no": "1549382",
       "school_raw": "Warrnambool East Primary Schoo",
@@ -2896,6 +2912,22 @@
       "role_group": "teaching",
       "first_seen": "2026-11-24"
     },
+    "1550004": {
+      "job_no": "1550004",
+      "school_raw": "Hume Valley School",
+      "position": "Leading Teacher - Junior Subschool",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
+    },
+    "1550013": {
+      "job_no": "1550013",
+      "school_raw": "Hume Valley School",
+      "position": "Graduate Teacher",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
+    },
     "1550023": {
       "job_no": "1550023",
       "school_raw": "Templestowe College",
@@ -3103,6 +3135,14 @@
       "classification": "ES1-3",
       "role_group": "education_support",
       "first_seen": "2026-11-23"
+    },
+    "1550442": {
+      "job_no": "1550442",
+      "school_raw": "Charles LaTrobe P-12 College",
+      "position": "Leading Teacher - Disability Inclusion Co-Ordinator",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
     },
     "1550453": {
       "job_no": "1550453",
@@ -3640,6 +3680,14 @@
       "role_group": "education_support",
       "first_seen": "2026-12-08"
     },
+    "1551328": {
+      "job_no": "1551328",
+      "school_raw": "Osbornes Flat Primary School",
+      "position": "Principal-Range 2",
+      "classification": "PR-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-11"
+    },
     "1551340": {
       "job_no": "1551340",
       "school_raw": "Victoria University SC",
@@ -3920,6 +3968,14 @@
       "role_group": "education_support",
       "first_seen": "2026-12-06"
     },
+    "1551760": {
+      "job_no": "1551760",
+      "school_raw": "Nossal High School",
+      "position": "IT Technician Support",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
+    },
     "1551818": {
       "job_no": "1551818",
       "school_raw": "Eastbourne Primary School",
@@ -4016,6 +4072,14 @@
       "role_group": "leadership",
       "first_seen": "2026-12-10"
     },
+    "1551978": {
+      "job_no": "1551978",
+      "school_raw": "Jennings Street School",
+      "position": "Occupational Therapist",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
+    },
     "1551980": {
       "job_no": "1551980",
       "school_raw": "Mickleham Secondary College",
@@ -4031,6 +4095,14 @@
       "classification": "AP-1",
       "role_group": "leadership",
       "first_seen": "2026-12-04"
+    },
+    "1551992": {
+      "job_no": "1551992",
+      "school_raw": "Parkville College",
+      "position": "Campus Principal- School Connect",
+      "classification": "AP-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-11"
     },
     "1552003": {
       "job_no": "1552003",
@@ -4136,6 +4208,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1552290": {
+      "job_no": "1552290",
+      "school_raw": "Beveridge Primary School",
+      "position": "2027 Classroom Teacher FTE 0.8",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
+    },
     "1552302": {
       "job_no": "1552302",
       "school_raw": "McKinnon Secondary College",
@@ -4151,6 +4231,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-04"
+    },
+    "1552316": {
+      "job_no": "1552316",
+      "school_raw": "Craigieburn Primary School",
+      "position": "Business Manager",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
     },
     "1552335": {
       "job_no": "1552335",
@@ -4200,6 +4288,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-30"
     },
+    "1552394": {
+      "job_no": "1552394",
+      "school_raw": "Oakwood School",
+      "position": "Receptionist",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
+    },
     "1552408": {
       "job_no": "1552408",
       "school_raw": "Umarkoo Primary School",
@@ -4215,6 +4311,30 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-27"
+    },
+    "1552448": {
+      "job_no": "1552448",
+      "school_raw": "Ballarat Specialist School",
+      "position": "ES Student Support Leader",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
+    },
+    "1552449": {
+      "job_no": "1552449",
+      "school_raw": "Ballarat Specialist School",
+      "position": "ES Student Support Leader",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
+    },
+    "1552450": {
+      "job_no": "1552450",
+      "school_raw": "Ballarat Specialist School",
+      "position": "ES Student Support Leader",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
     },
     "1552472": {
       "job_no": "1552472",
@@ -4400,6 +4520,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-09"
     },
+    "1552917": {
+      "job_no": "1552917",
+      "school_raw": "Riverbend Primary School",
+      "position": "Where Staff Are Valued and Every Student Matters. ONGOING 2027 Classroom Teacher position",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
+    },
     "1552918": {
       "job_no": "1552918",
       "school_raw": "Riverbend Primary School",
@@ -4407,6 +4535,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-04"
+    },
+    "1552919": {
+      "job_no": "1552919",
+      "school_raw": "Riverbend Primary School",
+      "position": "Where Staff Are Valued and Every Student Matters. ONGOING 2027 Classroom Teacher position",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
     },
     "1552920": {
       "job_no": "1552920",
@@ -4448,6 +4584,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-06"
     },
+    "1552938": {
+      "job_no": "1552938",
+      "school_raw": "Walcom Ngarrwa Secondary Coll",
+      "position": "ES1-2 Reception & Enrolments",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
+    },
     "1552976": {
       "job_no": "1552976",
       "school_raw": "Port Melbourne Sec College",
@@ -4471,6 +4615,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-07"
+    },
+    "1552984": {
+      "job_no": "1552984",
+      "school_raw": "Noble Park Primary School",
+      "position": "Leading Teacher Disability, Inclusion & Wellbeing 2 yr Tenure 1.0eft",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
     },
     "1553048": {
       "job_no": "1553048",
@@ -4648,6 +4800,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1553496": {
+      "job_no": "1553496",
+      "school_raw": "Watsonia Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
+    },
     "1553505": {
       "job_no": "1553505",
       "school_raw": "MacRobertson Girls High School",
@@ -4696,6 +4856,14 @@
       "role_group": "education_support",
       "first_seen": "2026-12-09"
     },
+    "1553663": {
+      "job_no": "1553663",
+      "school_raw": "Casey Fields Primary School",
+      "position": "Integration Aide - Disability Support",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
+    },
     "1553668": {
       "job_no": "1553668",
       "school_raw": "Wyndham Vale Primary School",
@@ -4743,6 +4911,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-06"
+    },
+    "1553822": {
+      "job_no": "1553822",
+      "school_raw": "Copperfield College",
+      "position": "Mental Health Practitioner ES1-4",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
     },
     "1553831": {
       "job_no": "1553831",
@@ -4848,6 +5024,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1554446": {
+      "job_no": "1554446",
+      "school_raw": "Dimboola Memorial Sec College",
+      "position": "Groundskeeper & Bus Driver",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-11"
+    },
     "1554455": {
       "job_no": "1554455",
       "school_raw": "Brauer Secondary College",
@@ -4863,6 +5047,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1554548": {
+      "job_no": "1554548",
+      "school_raw": "Monbulk Primary School",
+      "position": "Assistant Principal-Range 1",
+      "classification": "AP-1",
+      "role_group": "leadership",
+      "first_seen": "2026-12-11"
     },
     "1554585": {
       "job_no": "1554585",
@@ -4903,6 +5095,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-25"
+    },
+    "1554706": {
+      "job_no": "1554706",
+      "school_raw": "Somerville Secondary College",
+      "position": "VCE Business Management/Humanities Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
     },
     "1554880": {
       "job_no": "1554880",
@@ -4952,6 +5152,14 @@
       "role_group": "education_support",
       "first_seen": "2026-11-28"
     },
+    "1555157": {
+      "job_no": "1555157",
+      "school_raw": "Coolaroo South Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
+    },
     "1555228": {
       "job_no": "1555228",
       "school_raw": "Kuyim Primary School",
@@ -4999,6 +5207,14 @@
       "classification": "CLASS2",
       "role_group": "teaching",
       "first_seen": "2026-12-10"
+    },
+    "1556360": {
+      "job_no": "1556360",
+      "school_raw": "Bendigo Senior Secondary Colle",
+      "position": "Classroom Teacher - VCE VET Business",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-11"
     },
     "1556365": {
       "job_no": "1556365",
