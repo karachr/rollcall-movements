@@ -2504,6 +2504,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1549465": {
+      "job_no": "1549465",
+      "school_raw": "Heywood District Sec College",
+      "position": "Health and Physical Education Teacher 7-12",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-13"
+    },
     "1549466": {
       "job_no": "1549466",
       "school_raw": "Wattle Glen Primary School",
@@ -3744,6 +3752,22 @@
       "role_group": "education_support",
       "first_seen": "2026-12-09"
     },
+    "1551445": {
+      "job_no": "1551445",
+      "school_raw": "Victorian School Of Languages",
+      "position": "Leading Teacher Range 3 - Area Manager: East 1 (Doncaster SC, Blackburn HS, Box Hill HS)",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-13"
+    },
+    "1551448": {
+      "job_no": "1551448",
+      "school_raw": "Victorian School Of Languages",
+      "position": "Leading Teacher Range 3 - Area Manager: South-East (Dandenong HS, Berwick SC, Hampton Park SC)",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-13"
+    },
     "1551449": {
       "job_no": "1551449",
       "school_raw": "Wyndham Central Secondary Col",
@@ -4752,6 +4776,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1553278": {
+      "job_no": "1553278",
+      "school_raw": "Robinvale College",
+      "position": "Secondary PE Teacher (TFI 050)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-13"
+    },
     "1553371": {
       "job_no": "1553371",
       "school_raw": "Elevation Secondary College",
@@ -4936,6 +4968,22 @@
       "role_group": "teaching",
       "first_seen": "2026-12-07"
     },
+    "1553880": {
+      "job_no": "1553880",
+      "school_raw": "Ngayuk College",
+      "position": "Maths/Science Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-13"
+    },
+    "1553884": {
+      "job_no": "1553884",
+      "school_raw": "Ngayuk College",
+      "position": "English/Humanities Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-13"
+    },
     "1553885": {
       "job_no": "1553885",
       "school_raw": "Exford Primary School",
@@ -4943,6 +4991,14 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-12-06"
+    },
+    "1553943": {
+      "job_no": "1553943",
+      "school_raw": "Yarragon Primary School",
+      "position": "Assistant Principal-Range 1",
+      "classification": "AP-1",
+      "role_group": "leadership",
+      "first_seen": "2026-12-13"
     },
     "1553998": {
       "job_no": "1553998",
@@ -4959,6 +5015,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-24"
+    },
+    "1554011": {
+      "job_no": "1554011",
+      "school_raw": "Templestowe College",
+      "position": "Classroom Teacher - English Literature/English",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-13"
     },
     "1554172": {
       "job_no": "1554172",
@@ -5016,6 +5080,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-09"
     },
+    "1554435": {
+      "job_no": "1554435",
+      "school_raw": "Woori Yallock Primary School",
+      "position": "Assistant Principal-Range 1 FTE 0.6",
+      "classification": "AP-1",
+      "role_group": "leadership",
+      "first_seen": "2026-12-13"
+    },
     "1554438": {
       "job_no": "1554438",
       "school_raw": "Brauer Secondary College",
@@ -5031,6 +5103,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-11"
+    },
+    "1554452": {
+      "job_no": "1554452",
+      "school_raw": "Woori Yallock Primary School",
+      "position": "Assistant Principal-Range 1 FTE 0.6",
+      "classification": "AP-1",
+      "role_group": "leadership",
+      "first_seen": "2026-12-13"
     },
     "1554455": {
       "job_no": "1554455",
@@ -5103,6 +5183,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-11"
+    },
+    "1554750": {
+      "job_no": "1554750",
+      "school_raw": "Euroa Secondary College",
+      "position": "Hands on Program- Artisan Educator",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-13"
     },
     "1554880": {
       "job_no": "1554880",
@@ -5207,6 +5295,14 @@
       "classification": "CLASS2",
       "role_group": "teaching",
       "first_seen": "2026-12-10"
+    },
+    "1556073": {
+      "job_no": "1556073",
+      "school_raw": "Grayling Primary School",
+      "position": "Integration Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-13"
     },
     "1556360": {
       "job_no": "1556360",
