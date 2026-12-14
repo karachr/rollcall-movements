@@ -2752,6 +2752,14 @@
       "role_group": "leadership",
       "first_seen": "2026-11-23"
     },
+    "1549771": {
+      "job_no": "1549771",
+      "school_raw": "Mildura South Primary School",
+      "position": "Integration Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-14"
+    },
     "1549773": {
       "job_no": "1549773",
       "school_raw": "Barramayil Primary School",
@@ -2991,6 +2999,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-24"
+    },
+    "1550086": {
+      "job_no": "1550086",
+      "school_raw": "Sale & District Specialist Sch",
+      "position": "ES Leader",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-14"
     },
     "1550106": {
       "job_no": "1550106",
@@ -4152,6 +4168,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-04"
     },
+    "1552025": {
+      "job_no": "1552025",
+      "school_raw": "Bendigo Senior Secondary Colle",
+      "position": "Student Wellbeing Advisor (ES1-4)",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-14"
+    },
     "1552065": {
       "job_no": "1552065",
       "school_raw": "Jennings Street School",
@@ -4368,6 +4392,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1552497": {
+      "job_no": "1552497",
+      "school_raw": "Doveton College",
+      "position": "Learning Specialist - Professional Practice (2027 start)",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-14"
+    },
     "1552499": {
       "job_no": "1552499",
       "school_raw": "Doveton College",
@@ -4399,6 +4431,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1552528": {
+      "job_no": "1552528",
+      "school_raw": "Elisabeth Murdoch College",
+      "position": "Classroom Teacher - Drama & English",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-14"
     },
     "1552531": {
       "job_no": "1552531",
@@ -5240,6 +5280,14 @@
       "role_group": "education_support",
       "first_seen": "2026-11-28"
     },
+    "1554925": {
+      "job_no": "1554925",
+      "school_raw": "Mickleham Secondary College",
+      "position": "Classroom Teacher - Food Technology**2027 Start**",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-14"
+    },
     "1555157": {
       "job_no": "1555157",
       "school_raw": "Coolaroo South Primary School",
@@ -5303,6 +5351,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-13"
+    },
+    "1556081": {
+      "job_no": "1556081",
+      "school_raw": "Grayling Primary School",
+      "position": "Groundskeeper - 2 days Thu / Fri",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-14"
     },
     "1556360": {
       "job_no": "1556360",
