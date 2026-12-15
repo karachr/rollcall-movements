@@ -3720,6 +3720,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1551346": {
+      "job_no": "1551346",
+      "school_raw": "Wodonga Senior Sec. College",
+      "position": "Leading Teacher Range 3 (Shepparton Flexible Learning Centre)",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
     "1551347": {
       "job_no": "1551347",
       "school_raw": "Altona College",
@@ -3991,6 +3999,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-10"
+    },
+    "1551694": {
+      "job_no": "1551694",
+      "school_raw": "Lilydale High School",
+      "position": "Leading Teacher Range 3 - Year Level Head | Tenured (ongoing) | Full-Time | Lilydale High School",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1551743": {
       "job_no": "1551743",
@@ -4552,6 +4568,14 @@
       "role_group": "education_support",
       "first_seen": "2026-11-23"
     },
+    "1552848": {
+      "job_no": "1552848",
+      "school_raw": "Frankston High School",
+      "position": "CLASSROOM TEACHER - FOOD STUDIES 0.6 TF ONGOING ROLE",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
     "1552858": {
       "job_no": "1552858",
       "school_raw": "Edgars Creek Secondary College",
@@ -4688,6 +4712,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-11"
     },
+    "1553047": {
+      "job_no": "1553047",
+      "school_raw": "Healesville High School",
+      "position": "Classroom Teacher - English Humanities",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
     "1553048": {
       "job_no": "1553048",
       "school_raw": "Welshpool & District Primary S",
@@ -4768,6 +4800,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-06"
     },
+    "1553203": {
+      "job_no": "1553203",
+      "school_raw": "Malvern Central School",
+      "position": "Assistant Principal-Range 2",
+      "classification": "AP-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-16"
+    },
     "1553205": {
       "job_no": "1553205",
       "school_raw": "Keysborough Secondary College",
@@ -4783,6 +4823,14 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-12-10"
+    },
+    "1553214": {
+      "job_no": "1553214",
+      "school_raw": "Tarneit Senior College",
+      "position": "VCE English (2027 START)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1553236": {
       "job_no": "1553236",
@@ -4831,6 +4879,22 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-12-09"
+    },
+    "1553385": {
+      "job_no": "1553385",
+      "school_raw": "Narrarrang Primary School",
+      "position": "Mental Health & Wellbeing Teacher - Growing Futures, Together at Narrarrang",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
+    "1553412": {
+      "job_no": "1553412",
+      "school_raw": "Port Melbourne Sec College",
+      "position": "Business Management Teacher: Part-time 0.6-0.8FTE, Ongoing",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1553419": {
       "job_no": "1553419",
@@ -4920,6 +4984,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-03"
     },
+    "1553568": {
+      "job_no": "1553568",
+      "school_raw": "Wyndham Vale Primary School",
+      "position": "Reception - Administration Assistant",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
     "1553630": {
       "job_no": "1553630",
       "school_raw": "University High School",
@@ -4959,6 +5031,14 @@
       "classification": "AP-1",
       "role_group": "leadership",
       "first_seen": "2026-12-10"
+    },
+    "1553747": {
+      "job_no": "1553747",
+      "school_raw": "Yirrama Primary School",
+      "position": "Integration Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
     },
     "1553768": {
       "job_no": "1553768",
@@ -5040,6 +5120,14 @@
       "role_group": "leadership",
       "first_seen": "2026-12-13"
     },
+    "1553953": {
+      "job_no": "1553953",
+      "school_raw": "Campbellfield Heights Primary",
+      "position": "Learning Specialist 3",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
     "1553998": {
       "job_no": "1553998",
       "school_raw": "Woolsthorpe Primary School",
@@ -5072,6 +5160,14 @@
       "role_group": "education_support",
       "first_seen": "2026-12-09"
     },
+    "1554218": {
+      "job_no": "1554218",
+      "school_raw": "Greenvale Secondary College",
+      "position": "2027 Classroom Teacher Food Technology",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
     "1554220": {
       "job_no": "1554220",
       "school_raw": "Niddrie Autistic School",
@@ -5103,6 +5199,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-09"
+    },
+    "1554317": {
+      "job_no": "1554317",
+      "school_raw": "Swan Reach Primary School",
+      "position": "Business Manager",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
     },
     "1554402": {
       "job_no": "1554402",
@@ -5231,6 +5335,14 @@
       "classification": "ES1-3",
       "role_group": "education_support",
       "first_seen": "2026-12-13"
+    },
+    "1554772": {
+      "job_no": "1554772",
+      "school_raw": "Casey Fields Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1554880": {
       "job_no": "1554880",
@@ -5407,6 +5519,30 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-10"
+    },
+    "1556681": {
+      "job_no": "1556681",
+      "school_raw": "Swan Reach Primary School",
+      "position": "Integration Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
+    "1556873": {
+      "job_no": "1556873",
+      "school_raw": "Koo-Wee-Rup Secondary College",
+      "position": "Integration Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
+    "1557525": {
+      "job_no": "1557525",
+      "school_raw": "Northern Bay P-12 College",
+      "position": "Integration Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
     }
   }
 }
