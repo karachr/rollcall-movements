@@ -1,5 +1,13 @@
 {
   "records": {
+    "1520880": {
+      "job_no": "1520880",
+      "school_raw": "Rutherglen High School",
+      "position": "Classroom Support",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
     "1526788": {
       "job_no": "1526788",
       "school_raw": "Wodonga Senior Sec. College",
@@ -368,6 +376,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1543712": {
+      "job_no": "1543712",
+      "school_raw": "Lakes Entrance Primary School",
+      "position": "Education Support Officer",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
     "1543725": {
       "job_no": "1543725",
       "school_raw": "Walcom Ngarrwa Secondary Coll",
@@ -576,6 +592,14 @@
       "role_group": "leadership",
       "first_seen": "2026-11-27"
     },
+    "1544914": {
+      "job_no": "1544914",
+      "school_raw": "Kurunjang Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
     "1545058": {
       "job_no": "1545058",
       "school_raw": "Lakeview Senior College",
@@ -623,6 +647,14 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1545713": {
+      "job_no": "1545713",
+      "school_raw": "Williamstown Primary School",
+      "position": "Graduate Teacher Program",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1545714": {
       "job_no": "1545714",
@@ -744,6 +776,22 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1546317": {
+      "job_no": "1546317",
+      "school_raw": "Lakes Entrance Primary School",
+      "position": "Education Support Officer",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
+    "1546318": {
+      "job_no": "1546318",
+      "school_raw": "Lakes Entrance Primary School",
+      "position": "Education Support Officer",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
     "1546351": {
       "job_no": "1546351",
       "school_raw": "McClelland Secondary College",
@@ -751,6 +799,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1546357": {
+      "job_no": "1546357",
+      "school_raw": "Lakes Entrance Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1546594": {
       "job_no": "1546594",
@@ -1232,6 +1288,14 @@
       "role_group": "leadership",
       "first_seen": "2026-11-23"
     },
+    "1547471": {
+      "job_no": "1547471",
+      "school_raw": "Neerim District Secondary Coll",
+      "position": "Student Engagement Responder",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
     "1547496": {
       "job_no": "1547496",
       "school_raw": "Kyabram P-12 College",
@@ -1239,6 +1303,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1547506": {
+      "job_no": "1547506",
+      "school_raw": "Bacchus Marsh College",
+      "position": "Leading Teacher Range 3 - Applied Learning Leader",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1547526": {
       "job_no": "1547526",
@@ -2072,6 +2144,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-25"
     },
+    "1548900": {
+      "job_no": "1548900",
+      "school_raw": "Murrabit Group School",
+      "position": "Principal-Range 2",
+      "classification": "PR-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-16"
+    },
     "1548901": {
       "job_no": "1548901",
       "school_raw": "Carrum Downs Secondary College",
@@ -2183,6 +2263,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1549106": {
+      "job_no": "1549106",
+      "school_raw": "Thomastown Secondary College",
+      "position": "Digital Technologies Year 7-12",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1549110": {
       "job_no": "1549110",
@@ -3672,6 +3760,14 @@
       "role_group": "leadership",
       "first_seen": "2026-12-10"
     },
+    "1551309": {
+      "job_no": "1551309",
+      "school_raw": "Kurunjang Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
     "1551314": {
       "job_no": "1551314",
       "school_raw": "Chirnside Park Primary School",
@@ -3983,6 +4079,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-06"
+    },
+    "1551675": {
+      "job_no": "1551675",
+      "school_raw": "Dharra School",
+      "position": "Curriculum Innovations",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1551676": {
       "job_no": "1551676",
@@ -4544,6 +4648,38 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1552708": {
+      "job_no": "1552708",
+      "school_raw": "Beaconsfield Upper Primary Sch",
+      "position": "Principal-Range 3",
+      "classification": "PR-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-16"
+    },
+    "1552717": {
+      "job_no": "1552717",
+      "school_raw": "Deer Park North Primary School",
+      "position": "Learning Specialist Range 3 - Maths",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
+    "1552718": {
+      "job_no": "1552718",
+      "school_raw": "Deer Park North Primary School",
+      "position": "Learning Specialist Range 3 - F-2",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
+    "1552746": {
+      "job_no": "1552746",
+      "school_raw": "Donnybrook Primary School",
+      "position": "Finance Manager",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
     "1552770": {
       "job_no": "1552770",
       "school_raw": "Djirri Djirri School",
@@ -4607,6 +4743,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-09"
+    },
+    "1552910": {
+      "job_no": "1552910",
+      "school_raw": "Moe - Albert St Primary School",
+      "position": "Principal-Range 3",
+      "classification": "PR-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-16"
     },
     "1552917": {
       "job_no": "1552917",
@@ -4711,6 +4855,14 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-12-11"
+    },
+    "1553028": {
+      "job_no": "1553028",
+      "school_raw": "Walcom Ngarrwa Secondary Coll",
+      "position": "Educational Leadership (Sub-School)",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1553047": {
       "job_no": "1553047",
@@ -4830,6 +4982,14 @@
       "position": "VCE English (2027 START)",
       "classification": "CLASS",
       "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
+    "1553215": {
+      "job_no": "1553215",
+      "school_raw": "Carlton Primary School",
+      "position": "Principal-Range 3",
+      "classification": "PR-3",
+      "role_group": "leadership",
       "first_seen": "2026-12-16"
     },
     "1553236": {
@@ -5048,6 +5208,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-08"
     },
+    "1553774": {
+      "job_no": "1553774",
+      "school_raw": "Victoria University SC",
+      "position": "Classroom Teacher- English - Start 2027 ONGOING",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
     "1553780": {
       "job_no": "1553780",
       "school_raw": "Edenbrook Secondary College",
@@ -5152,6 +5320,22 @@
       "role_group": "teaching",
       "first_seen": "2026-12-13"
     },
+    "1554029": {
+      "job_no": "1554029",
+      "school_raw": "Rosedale Primary School",
+      "position": "Principal-Range 3",
+      "classification": "PR-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-16"
+    },
+    "1554111": {
+      "job_no": "1554111",
+      "school_raw": "Lyndhurst Secondary College",
+      "position": "Student Records / Reception / First Aid Support - Education Support Range 2",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
     "1554172": {
       "job_no": "1554172",
       "school_raw": "Thornhill Park Primary School",
@@ -5159,6 +5343,14 @@
       "classification": "ES1-5",
       "role_group": "education_support",
       "first_seen": "2026-12-09"
+    },
+    "1554182": {
+      "job_no": "1554182",
+      "school_raw": "Dharra School",
+      "position": "Assistant Principal-Range 2 - Learning, Curriculum and Achievement",
+      "classification": "AP-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-16"
     },
     "1554218": {
       "job_no": "1554218",
@@ -5288,6 +5480,30 @@
       "role_group": "leadership",
       "first_seen": "2026-12-10"
     },
+    "1554599": {
+      "job_no": "1554599",
+      "school_raw": "Western English LanguageSchool",
+      "position": "Leading Teacher EAL Primary Mental Health",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
+    },
+    "1554607": {
+      "job_no": "1554607",
+      "school_raw": "Rosehill Secondary College",
+      "position": "Learning Support Officer - West Essendon Area",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
+    "1554631": {
+      "job_no": "1554631",
+      "school_raw": "Greenvale Secondary College",
+      "position": "Assistant Principal - Teaching Learning and Engagement",
+      "classification": "AP-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-16"
+    },
     "1554640": {
       "job_no": "1554640",
       "school_raw": "Officer Specialist School",
@@ -5408,6 +5624,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-11"
     },
+    "1555219": {
+      "job_no": "1555219",
+      "school_raw": "Hamilton Parklands School",
+      "position": "Integration Teacher Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
     "1555228": {
       "job_no": "1555228",
       "school_raw": "Kuyim Primary School",
@@ -5431,6 +5655,22 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-06"
+    },
+    "1555339": {
+      "job_no": "1555339",
+      "school_raw": "Balwyn Primary School",
+      "position": "Administration Support",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-16"
+    },
+    "1555430": {
+      "job_no": "1555430",
+      "school_raw": "Coburn Primary School",
+      "position": "Graduate Teacher Program (GTRI096) - Coburn Primary School $$ Financial Incentive",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-16"
     },
     "1555769": {
       "job_no": "1555769",
