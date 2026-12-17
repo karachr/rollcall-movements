@@ -3008,6 +3008,14 @@
       "role_group": "leadership",
       "first_seen": "2026-11-23"
     },
+    "1549926": {
+      "job_no": "1549926",
+      "school_raw": "Hume Valley School",
+      "position": "Classroom Teacher - General",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
     "1549945": {
       "job_no": "1549945",
       "school_raw": "Fountain Gate Primary School",
@@ -3119,6 +3127,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-28"
+    },
+    "1550078": {
+      "job_no": "1550078",
+      "school_raw": "Manorvale Primary School",
+      "position": "Chef",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-18"
     },
     "1550081": {
       "job_no": "1550081",
@@ -3367,6 +3383,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-24"
+    },
+    "1550577": {
+      "job_no": "1550577",
+      "school_raw": "Manorvale Primary School",
+      "position": "Meals Program Support",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-18"
     },
     "1550600": {
       "job_no": "1550600",
@@ -3760,6 +3784,14 @@
       "role_group": "education_support",
       "first_seen": "2026-11-24"
     },
+    "1551227": {
+      "job_no": "1551227",
+      "school_raw": "Bentleigh Secondary College",
+      "position": "Principal-Range 5",
+      "classification": "PR-5",
+      "role_group": "leadership",
+      "first_seen": "2026-12-18"
+    },
     "1551241": {
       "job_no": "1551241",
       "school_raw": "Alamanda K-9 College",
@@ -4104,6 +4136,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-30"
     },
+    "1551652": {
+      "job_no": "1551652",
+      "school_raw": "Ashby Primary School",
+      "position": "Principal-Range 3",
+      "classification": "PR-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-18"
+    },
     "1551658": {
       "job_no": "1551658",
       "school_raw": "Marra School",
@@ -4264,6 +4304,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-03"
     },
+    "1551894": {
+      "job_no": "1551894",
+      "school_raw": "Victoria University SC",
+      "position": "Learning Specialist - iCAN Leader",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
     "1551904": {
       "job_no": "1551904",
       "school_raw": "William Ruthven Sec. College",
@@ -4383,6 +4431,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-27"
+    },
+    "1552239": {
+      "job_no": "1552239",
+      "school_raw": "Belvoir School",
+      "position": "Occupational Therapist Range 4 ONGOING",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-18"
     },
     "1552240": {
       "job_no": "1552240",
@@ -4952,6 +5008,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-16"
     },
+    "1553046": {
+      "job_no": "1553046",
+      "school_raw": "Hallam Secondary College",
+      "position": "Assistant Principal-Range 2",
+      "classification": "AP-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-18"
+    },
     "1553047": {
       "job_no": "1553047",
       "school_raw": "Healesville High School",
@@ -5288,6 +5352,22 @@
       "role_group": "teaching",
       "first_seen": "2026-12-09"
     },
+    "1553670": {
+      "job_no": "1553670",
+      "school_raw": "Botanic Ridge Primary School",
+      "position": "Classroom and Student Support - Other",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-18"
+    },
+    "1553680": {
+      "job_no": "1553680",
+      "school_raw": "Botanic Ridge Primary School",
+      "position": "Classroom and Student Support - Other",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-18"
+    },
     "1553716": {
       "job_no": "1553716",
       "school_raw": "Glenroy Central Primary School",
@@ -5368,6 +5448,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-13"
     },
+    "1553881": {
+      "job_no": "1553881",
+      "school_raw": "Hume Valley School",
+      "position": "Specialist Teacher - PE \"INCENTIVE PAYMENT $5,000\"",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
     "1553884": {
       "job_no": "1553884",
       "school_raw": "Ngayuk College",
@@ -5408,6 +5496,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-26"
     },
+    "1554004": {
+      "job_no": "1554004",
+      "school_raw": "Kingston Heath Primary School",
+      "position": "Principal-Range 3",
+      "classification": "PR-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-18"
+    },
     "1554006": {
       "job_no": "1554006",
       "school_raw": "Warrnambool Primary School",
@@ -5447,6 +5543,14 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-12-17"
+    },
+    "1554166": {
+      "job_no": "1554166",
+      "school_raw": "Footscray Primary School",
+      "position": "Teacher Aide - Integration Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-18"
     },
     "1554172": {
       "job_no": "1554172",
@@ -5496,6 +5600,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-09"
     },
+    "1554223": {
+      "job_no": "1554223",
+      "school_raw": "Greenvale Secondary College",
+      "position": "2027 Classroom Teacher Maths",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
     "1554255": {
       "job_no": "1554255",
       "school_raw": "Niddrie Autistic School",
@@ -5543,6 +5655,14 @@
       "classification": "GRD",
       "role_group": "teaching",
       "first_seen": "2026-12-09"
+    },
+    "1554430": {
+      "job_no": "1554430",
+      "school_raw": "Marnebek School",
+      "position": "Assistant Principal-Range 2",
+      "classification": "AP-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-18"
     },
     "1554435": {
       "job_no": "1554435",
@@ -5600,6 +5720,14 @@
       "role_group": "leadership",
       "first_seen": "2026-12-11"
     },
+    "1554570": {
+      "job_no": "1554570",
+      "school_raw": "Marnebek School",
+      "position": "Learning Specialist",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
     "1554585": {
       "job_no": "1554585",
       "school_raw": "Foster Primary School",
@@ -5640,6 +5768,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-27"
     },
+    "1554646": {
+      "job_no": "1554646",
+      "school_raw": "Marnebek School",
+      "position": "Social Worker",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-18"
+    },
     "1554652": {
       "job_no": "1554652",
       "school_raw": "Northern Bay P-12 College",
@@ -5663,6 +5799,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-25"
+    },
+    "1554692": {
+      "job_no": "1554692",
+      "school_raw": "Lalor Secondary College",
+      "position": "Instrumental Music Instructor - Drums/Percussion (0.2 Fixed Term)",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-18"
     },
     "1554706": {
       "job_no": "1554706",
@@ -5744,6 +5888,22 @@
       "role_group": "teaching",
       "first_seen": "2026-12-14"
     },
+    "1554993": {
+      "job_no": "1554993",
+      "school_raw": "Berwick Secondary College",
+      "position": "VCE English Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
+    "1555063": {
+      "job_no": "1555063",
+      "school_raw": "Donnybrook Primary School",
+      "position": "2027 Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
     "1555157": {
       "job_no": "1555157",
       "school_raw": "Coolaroo South Primary School",
@@ -5751,6 +5911,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-11"
+    },
+    "1555203": {
+      "job_no": "1555203",
+      "school_raw": "Lucas Primary School",
+      "position": "Learning Specialist 3",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
     },
     "1555219": {
       "job_no": "1555219",
@@ -5775,6 +5943,14 @@
       "classification": "AP-1",
       "role_group": "leadership",
       "first_seen": "2026-12-17"
+    },
+    "1555309": {
+      "job_no": "1555309",
+      "school_raw": "Beaumaris Secondary College",
+      "position": "Classroom and Student Support (2)",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-18"
     },
     "1555310": {
       "job_no": "1555310",
@@ -5816,6 +5992,38 @@
       "role_group": "teaching",
       "first_seen": "2026-12-16"
     },
+    "1555500": {
+      "job_no": "1555500",
+      "school_raw": "Thomastown Secondary College",
+      "position": "HHD/PE Year 7-12",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
+    "1555577": {
+      "job_no": "1555577",
+      "school_raw": "Victoria University SC",
+      "position": "Senior Health / Physical Education Start 2027- ONGOING",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
+    "1555590": {
+      "job_no": "1555590",
+      "school_raw": "Lakes Entrance Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
+    "1555740": {
+      "job_no": "1555740",
+      "school_raw": "Thomastown Secondary College",
+      "position": "Visual Communication Design/Media",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
     "1555756": {
       "job_no": "1555756",
       "school_raw": "Merri River School",
@@ -5839,6 +6047,22 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-17"
+    },
+    "1555798": {
+      "job_no": "1555798",
+      "school_raw": "Edenbrook Secondary College",
+      "position": "2027 Leading Teacher - Range 3 - Student Engagement",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
+    "1555871": {
+      "job_no": "1555871",
+      "school_raw": "Coral Park Primary School",
+      "position": "Assistant Principal-Range 1",
+      "classification": "AP-1",
+      "role_group": "leadership",
+      "first_seen": "2026-12-18"
     },
     "1555904": {
       "job_no": "1555904",
@@ -5864,6 +6088,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-10"
     },
+    "1556020": {
+      "job_no": "1556020",
+      "school_raw": "Mordialloc College",
+      "position": "Assistant Principal (AP2) Teaching & Learning / Sub-School Oversight - Fixed Term (Tenure) 27/01/2027 - 28/01/2029",
+      "classification": "AP-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-18"
+    },
     "1556073": {
       "job_no": "1556073",
       "school_raw": "Grayling Primary School",
@@ -5879,6 +6111,22 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-14"
+    },
+    "1556179": {
+      "job_no": "1556179",
+      "school_raw": "Greenvale Secondary College",
+      "position": "Leading Teacher for Inclusion",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
+    },
+    "1556326": {
+      "job_no": "1556326",
+      "school_raw": "Riverbend Primary School",
+      "position": "Learning Specialist - Building Teaching Excellence",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-18"
     },
     "1556360": {
       "job_no": "1556360",
