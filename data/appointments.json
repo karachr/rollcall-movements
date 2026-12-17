@@ -32,6 +32,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1536264": {
+      "job_no": "1536264",
+      "school_raw": "Broadmeadows Special Develop.",
+      "position": "Speech Pathologist",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-17"
+    },
     "1538199": {
       "job_no": "1538199",
       "school_raw": "Lindenow South Primary School",
@@ -192,6 +200,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-10"
     },
+    "1541630": {
+      "job_no": "1541630",
+      "school_raw": "Lowanna College",
+      "position": "Classroom Teacher Humanities",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-17"
+    },
     "1541631": {
       "job_no": "1541631",
       "school_raw": "Lakes Entrance Primary School",
@@ -295,6 +311,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-26"
+    },
+    "1542856": {
+      "job_no": "1542856",
+      "school_raw": "Lakes Entrance Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-17"
     },
     "1543001": {
       "job_no": "1543001",
@@ -503,6 +527,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-23"
+    },
+    "1544247": {
+      "job_no": "1544247",
+      "school_raw": "Tarnagulla Primary School",
+      "position": "Principal-Range 2",
+      "classification": "PR-2",
+      "role_group": "leadership",
+      "first_seen": "2026-12-17"
     },
     "1544250": {
       "job_no": "1544250",
@@ -2176,6 +2208,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1548934": {
+      "job_no": "1548934",
+      "school_raw": "Karwan Primary School",
+      "position": "Help Shape Bright Futures - Become an Integration Aide at Karwan Primary School",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-17"
+    },
     "1548972": {
       "job_no": "1548972",
       "school_raw": "Nthn Collge of Arts Technlgy",
@@ -3648,6 +3688,14 @@
       "role_group": "education_support",
       "first_seen": "2026-11-24"
     },
+    "1551157": {
+      "job_no": "1551157",
+      "school_raw": "Irymple Secondary College",
+      "position": "Principal-Range 4",
+      "classification": "PR-4",
+      "role_group": "leadership",
+      "first_seen": "2026-12-17"
+    },
     "1551159": {
       "job_no": "1551159",
       "school_raw": "Ngayuk College",
@@ -4039,6 +4087,14 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-11-27"
+    },
+    "1551601": {
+      "job_no": "1551601",
+      "school_raw": "Rubicon Outdoor School",
+      "position": "Maintenance & Grounds Support - Thornton Campus",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-17"
     },
     "1551611": {
       "job_no": "1551611",
@@ -4672,6 +4728,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-16"
     },
+    "1552725": {
+      "job_no": "1552725",
+      "school_raw": "Rosamond School",
+      "position": "Mental Health Practitioner",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-17"
+    },
     "1552746": {
       "job_no": "1552746",
       "school_raw": "Donnybrook Primary School",
@@ -4848,6 +4912,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-07"
     },
+    "1552981": {
+      "job_no": "1552981",
+      "school_raw": "Mentone Girls Secondry College",
+      "position": "Year 7-12 Science and VCE Psychology Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-17"
+    },
     "1552984": {
       "job_no": "1552984",
       "school_raw": "Noble Park Primary School",
@@ -4855,6 +4927,22 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-12-11"
+    },
+    "1552985": {
+      "job_no": "1552985",
+      "school_raw": "Sunbury Downs Secondary Colleg",
+      "position": "*2027 Start - Classroom Teacher - English/Humanities (Includes 12-month English Domain Leader responsibilities)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-17"
+    },
+    "1553016": {
+      "job_no": "1553016",
+      "school_raw": "Mullauna Secondary College",
+      "position": "*ONGOING* German Languange Teacher Y7 - Y12",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-17"
     },
     "1553028": {
       "job_no": "1553028",
@@ -4927,6 +5015,14 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1553150": {
+      "job_no": "1553150",
+      "school_raw": "Charles LaTrobe P-12 College",
+      "position": "Facilities and Maintenance Manager ES1-3 (0.8)",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-17"
     },
     "1553151": {
       "job_no": "1553151",
@@ -5031,6 +5127,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-13"
+    },
+    "1553308": {
+      "job_no": "1553308",
+      "school_raw": "Parkville College",
+      "position": "Graduate Education Support Program (GESRI003) Office Administrator - Parkville College",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-17"
     },
     "1553371": {
       "job_no": "1553371",
@@ -5336,6 +5440,14 @@
       "role_group": "education_support",
       "first_seen": "2026-12-16"
     },
+    "1554118": {
+      "job_no": "1554118",
+      "school_raw": "Mildura Primary School",
+      "position": "Leading Teacher - Wellbeing and Support (TFI 073)",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-17"
+    },
     "1554172": {
       "job_no": "1554172",
       "school_raw": "Thornhill Park Primary School",
@@ -5391,6 +5503,22 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-09"
+    },
+    "1554287": {
+      "job_no": "1554287",
+      "school_raw": "Maribyrnong College",
+      "position": "Maribyrnong College - Junior School (Year 7 & 8) Office Manager",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-17"
+    },
+    "1554293": {
+      "job_no": "1554293",
+      "school_raw": "Dillbadin Primary School",
+      "position": "Education Support",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-17"
     },
     "1554317": {
       "job_no": "1554317",
@@ -5640,6 +5768,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1555260": {
+      "job_no": "1555260",
+      "school_raw": "William Ruthven Primary School",
+      "position": "Assistant Principal-Range 1",
+      "classification": "AP-1",
+      "role_group": "leadership",
+      "first_seen": "2026-12-17"
+    },
     "1555310": {
       "job_no": "1555310",
       "school_raw": "Northern Bay P-12 College",
@@ -5664,6 +5800,14 @@
       "role_group": "education_support",
       "first_seen": "2026-12-16"
     },
+    "1555378": {
+      "job_no": "1555378",
+      "school_raw": "Glenroy Central Primary School",
+      "position": "Learning Specialist 3 - Junior Learning Community",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-17"
+    },
     "1555430": {
       "job_no": "1555430",
       "school_raw": "Coburn Primary School",
@@ -5672,6 +5816,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-16"
     },
+    "1555756": {
+      "job_no": "1555756",
+      "school_raw": "Merri River School",
+      "position": "Leading Teacher-Disability Inclusion, PLC Implementation and Wellbeing",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-17"
+    },
     "1555769": {
       "job_no": "1555769",
       "school_raw": "Keysborough Secondary College",
@@ -5679,6 +5831,22 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-08"
+    },
+    "1555785": {
+      "job_no": "1555785",
+      "school_raw": "Whittington Primary School",
+      "position": "Groundskeeper",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-17"
+    },
+    "1555904": {
+      "job_no": "1555904",
+      "school_raw": "Cranbourne West Sec College",
+      "position": "Leading Teacher - Team Leader - VETDSS",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-17"
     },
     "1555923": {
       "job_no": "1555923",
@@ -5775,6 +5943,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-16"
+    },
+    "1557494": {
+      "job_no": "1557494",
+      "school_raw": "Bemin Secondary College",
+      "position": "Classroom Teacher HUMS",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-17"
     },
     "1557525": {
       "job_no": "1557525",
