@@ -240,6 +240,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1542077": {
+      "job_no": "1542077",
+      "school_raw": "Sunshine College",
+      "position": "Health & Physical Education Years 7-12 Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
     "1542220": {
       "job_no": "1542220",
       "school_raw": "Belvoir School",
@@ -3008,6 +3016,14 @@
       "role_group": "leadership",
       "first_seen": "2026-11-23"
     },
+    "1549924": {
+      "job_no": "1549924",
+      "school_raw": "Hume Valley School",
+      "position": "Classroom Teacher - Early Years",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
     "1549926": {
       "job_no": "1549926",
       "school_raw": "Hume Valley School",
@@ -3960,6 +3976,22 @@
       "role_group": "teaching",
       "first_seen": "2026-12-13"
     },
+    "1551446": {
+      "job_no": "1551446",
+      "school_raw": "Victorian School Of Languages",
+      "position": "Leading Teacher Range 3 - Area Manager: East 2 (Glen Waverley SC, Carwatha SC, Brentwood SC)",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
+    "1551447": {
+      "job_no": "1551447",
+      "school_raw": "Victorian School Of Languages",
+      "position": "Leading Teacher Range 3 - Area Manager: Country (Bendigo, Mildura, Ballarat, Croydon, Shepparton, Wodonga)",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
     "1551448": {
       "job_no": "1551448",
       "school_raw": "Victorian School Of Languages",
@@ -4423,6 +4455,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1552186": {
+      "job_no": "1552186",
+      "school_raw": "Rubicon Outdoor School",
+      "position": "Catering Assistant - Thornton Campus",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
     },
     "1552226": {
       "job_no": "1552226",
@@ -5384,6 +5424,14 @@
       "role_group": "education_support",
       "first_seen": "2026-12-16"
     },
+    "1553761": {
+      "job_no": "1553761",
+      "school_raw": "Sunshine College",
+      "position": "Ongoing Mathematics Years 7-12 Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
     "1553768": {
       "job_no": "1553768",
       "school_raw": "Victoria University SC",
@@ -5440,6 +5488,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-07"
     },
+    "1553869": {
+      "job_no": "1553869",
+      "school_raw": "Mildura Senior College",
+      "position": "Classroom Teacher - VCE English & VM Literacy (TFI 027)",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
     "1553880": {
       "job_no": "1553880",
       "school_raw": "Ngayuk College",
@@ -5471,6 +5527,14 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-12-06"
+    },
+    "1553940": {
+      "job_no": "1553940",
+      "school_raw": "Warragul Regional College",
+      "position": "Year Level Administration - Education Support",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
     },
     "1553943": {
       "job_no": "1553943",
@@ -5559,6 +5623,14 @@
       "classification": "ES1-5",
       "role_group": "education_support",
       "first_seen": "2026-12-09"
+    },
+    "1554176": {
+      "job_no": "1554176",
+      "school_raw": "Brinbeal Secondary College",
+      "position": "Maths Teacher (Ongoing) - 2027 - new opportunity with a growing school",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
     },
     "1554182": {
       "job_no": "1554182",
@@ -5704,6 +5776,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1554498": {
+      "job_no": "1554498",
+      "school_raw": "Sunshine Special Development S",
+      "position": "Learning Specialist Range 3",
+      "classification": "LEARN",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
     "1554499": {
       "job_no": "1554499",
       "school_raw": "McClelland Secondary College",
@@ -5720,6 +5800,14 @@
       "role_group": "leadership",
       "first_seen": "2026-12-11"
     },
+    "1554564": {
+      "job_no": "1554564",
+      "school_raw": "Lyndale Secondary College",
+      "position": "Mental Health Practitioner",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
+    },
     "1554570": {
       "job_no": "1554570",
       "school_raw": "Marnebek School",
@@ -5728,6 +5816,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-18"
     },
+    "1554584": {
+      "job_no": "1554584",
+      "school_raw": "Richmond West Primary School",
+      "position": "Integration Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
+    },
     "1554585": {
       "job_no": "1554585",
       "school_raw": "Foster Primary School",
@@ -5735,6 +5831,14 @@
       "classification": "AP-1",
       "role_group": "leadership",
       "first_seen": "2026-12-10"
+    },
+    "1554597": {
+      "job_no": "1554597",
+      "school_raw": "Richmond West Primary School",
+      "position": "Integration Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
     },
     "1554599": {
       "job_no": "1554599",
@@ -5799,6 +5903,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-11-25"
+    },
+    "1554684": {
+      "job_no": "1554684",
+      "school_raw": "Leopold Primary School",
+      "position": "Business Manager",
+      "classification": "ES1-5",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
     },
     "1554692": {
       "job_no": "1554692",
@@ -5912,6 +6024,30 @@
       "role_group": "teaching",
       "first_seen": "2026-12-11"
     },
+    "1555181": {
+      "job_no": "1555181",
+      "school_raw": "Greenvale Secondary College",
+      "position": "Sub School Administration",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
+    },
+    "1555182": {
+      "job_no": "1555182",
+      "school_raw": "Walcom Ngarrwa Secondary Coll",
+      "position": "English Teacher & one other method",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
+    "1555184": {
+      "job_no": "1555184",
+      "school_raw": "Walcom Ngarrwa Secondary Coll",
+      "position": "Maths & Science Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
     "1555203": {
       "job_no": "1555203",
       "school_raw": "Lucas Primary School",
@@ -5919,6 +6055,14 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-12-18"
+    },
+    "1555204": {
+      "job_no": "1555204",
+      "school_raw": "Walcom Ngarrwa Secondary Coll",
+      "position": "Maths Teacher & one other method",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
     },
     "1555219": {
       "job_no": "1555219",
@@ -6016,6 +6160,22 @@
       "role_group": "teaching",
       "first_seen": "2026-12-18"
     },
+    "1555617": {
+      "job_no": "1555617",
+      "school_raw": "Wayi School",
+      "position": "Student Engagement and Wellbeing Administration Assistant",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
+    },
+    "1555653": {
+      "job_no": "1555653",
+      "school_raw": "Lowanna College",
+      "position": "Mini School Coordinator",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
+    },
     "1555740": {
       "job_no": "1555740",
       "school_raw": "Thomastown Secondary College",
@@ -6040,6 +6200,22 @@
       "role_group": "teaching",
       "first_seen": "2026-12-08"
     },
+    "1555781": {
+      "job_no": "1555781",
+      "school_raw": "Wayi School",
+      "position": "Individualised Learning Program Facilitator 1-3",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
+    },
+    "1555782": {
+      "job_no": "1555782",
+      "school_raw": "Wayi School",
+      "position": "Individualised Learning Program Facilitator 1-3",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
+    },
     "1555785": {
       "job_no": "1555785",
       "school_raw": "Whittington Primary School",
@@ -6055,6 +6231,38 @@
       "classification": "LEAD",
       "role_group": "teaching",
       "first_seen": "2026-12-18"
+    },
+    "1555808": {
+      "job_no": "1555808",
+      "school_raw": "Langley Primary School",
+      "position": "Leading Teacher Range 3",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
+    "1555845": {
+      "job_no": "1555845",
+      "school_raw": "Roxburgh College",
+      "position": "Health & PE",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
+    "1555857": {
+      "job_no": "1555857",
+      "school_raw": "Port Melbourne Sec College",
+      "position": "English Classroom Teacher (including VCE): Full-time, Ongoing",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
+    "1555870": {
+      "job_no": "1555870",
+      "school_raw": "Riverbend Primary School",
+      "position": "Where Staff Are Valued and Every Student Matters. ONGOING 2027 Teaching position",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
     },
     "1555871": {
       "job_no": "1555871",
@@ -6080,6 +6288,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-09"
     },
+    "1555925": {
+      "job_no": "1555925",
+      "school_raw": "Mount Ridley P-12 College",
+      "position": "Careers and Student Pathways Counsellor",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
+    },
     "1555967": {
       "job_no": "1555967",
       "school_raw": "Dimboola Primary School",
@@ -6087,6 +6303,14 @@
       "classification": "CLASS2",
       "role_group": "teaching",
       "first_seen": "2026-12-10"
+    },
+    "1555994": {
+      "job_no": "1555994",
+      "school_raw": "Red Cliffs Secondary College",
+      "position": "Classroom and Student Support - Other ES 1 - 2",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
     },
     "1556020": {
       "job_no": "1556020",
@@ -6112,6 +6336,14 @@
       "role_group": "education_support",
       "first_seen": "2026-12-14"
     },
+    "1556143": {
+      "job_no": "1556143",
+      "school_raw": "Gisborne Secondary College",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
     "1556179": {
       "job_no": "1556179",
       "school_raw": "Greenvale Secondary College",
@@ -6120,6 +6352,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-18"
     },
+    "1556239": {
+      "job_no": "1556239",
+      "school_raw": "Brinbeal Secondary College",
+      "position": "English Teacher (Ongoing) - 2027 - new opportunity with a growing school",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
     "1556326": {
       "job_no": "1556326",
       "school_raw": "Riverbend Primary School",
@@ -6127,6 +6367,14 @@
       "classification": "LEARN",
       "role_group": "teaching",
       "first_seen": "2026-12-18"
+    },
+    "1556358": {
+      "job_no": "1556358",
+      "school_raw": "Lakeview Senior College",
+      "position": "Community Liaison & Engagement Officer",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-20"
     },
     "1556360": {
       "job_no": "1556360",
@@ -6151,6 +6399,14 @@
       "classification": "GRD",
       "role_group": "teaching",
       "first_seen": "2026-12-09"
+    },
+    "1556487": {
+      "job_no": "1556487",
+      "school_raw": "Brunswick East Primary School",
+      "position": "Graduate Teacher Program",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
     },
     "1556551": {
       "job_no": "1556551",
@@ -6207,6 +6463,22 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-16"
+    },
+    "1557659": {
+      "job_no": "1557659",
+      "school_raw": "Bulleen Heights School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
+    },
+    "1557859": {
+      "job_no": "1557859",
+      "school_raw": "Willaura Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-20"
     }
   }
 }
