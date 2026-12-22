@@ -1032,6 +1032,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1547018": {
+      "job_no": "1547018",
+      "school_raw": "Broadford Secondary College",
+      "position": "Psychology & VM Teacher - 2027 Start",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-22"
+    },
     "1547033": {
       "job_no": "1547033",
       "school_raw": "Forest Hill College",
@@ -2072,6 +2080,14 @@
       "role_group": "teaching",
       "first_seen": "2026-11-23"
     },
+    "1548765": {
+      "job_no": "1548765",
+      "school_raw": "Roxburgh College",
+      "position": "Leading Teacher initial focus Instructional Coach & Gateway Campus Manager",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-22"
+    },
     "1548770": {
       "job_no": "1548770",
       "school_raw": "Clyde Secondary College",
@@ -2223,6 +2239,22 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-17"
+    },
+    "1548935": {
+      "job_no": "1548935",
+      "school_raw": "Roxburgh College",
+      "position": "Leading Teacher Range initial focus Instructional Coach & Student Manager",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-22"
+    },
+    "1548937": {
+      "job_no": "1548937",
+      "school_raw": "Roxburgh College",
+      "position": "Leading Teacher initial focus Instructional Coach & Student Manager",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-22"
     },
     "1548972": {
       "job_no": "1548972",
@@ -3303,6 +3335,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-11-23"
+    },
+    "1550430": {
+      "job_no": "1550430",
+      "school_raw": "Walcom Ngarrwa Secondary Coll",
+      "position": "Outdoor education and one other subject - 2027 start",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-22"
     },
     "1550435": {
       "job_no": "1550435",
@@ -5040,6 +5080,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-17"
     },
+    "1553019": {
+      "job_no": "1553019",
+      "school_raw": "Walcom Ngarrwa Secondary Coll",
+      "position": "Year Level Leader - any method",
+      "classification": "CLASS2",
+      "role_group": "teaching",
+      "first_seen": "2026-12-22"
+    },
     "1553028": {
       "job_no": "1553028",
       "school_raw": "Walcom Ngarrwa Secondary Coll",
@@ -5608,6 +5656,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-17"
     },
+    "1554127": {
+      "job_no": "1554127",
+      "school_raw": "Cranbourne Secondary College",
+      "position": "Receptionist",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-22"
+    },
     "1554166": {
       "job_no": "1554166",
       "school_raw": "Footscray Primary School",
@@ -5791,6 +5847,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-01"
+    },
+    "1554503": {
+      "job_no": "1554503",
+      "school_raw": "Swifts Creek P-12 School",
+      "position": "Leading Teacher- (SWPBS)",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-22"
     },
     "1554548": {
       "job_no": "1554548",
@@ -6064,6 +6128,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-20"
     },
+    "1555218": {
+      "job_no": "1555218",
+      "school_raw": "Broadford Secondary College",
+      "position": "Japanese Teacher - 2027 Start",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-22"
+    },
     "1555219": {
       "job_no": "1555219",
       "school_raw": "Hamilton Parklands School",
@@ -6080,6 +6152,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-01"
     },
+    "1555258": {
+      "job_no": "1555258",
+      "school_raw": "Flowerdale Primary School",
+      "position": "Classroom and Student Support - Other",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-22"
+    },
     "1555260": {
       "job_no": "1555260",
       "school_raw": "William Ruthven Primary School",
@@ -6087,6 +6167,14 @@
       "classification": "AP-1",
       "role_group": "leadership",
       "first_seen": "2026-12-17"
+    },
+    "1555286": {
+      "job_no": "1555286",
+      "school_raw": "Lakes Entrance Secondary Colle",
+      "position": "Principal-Range 5",
+      "classification": "PR-5",
+      "role_group": "leadership",
+      "first_seen": "2026-12-22"
     },
     "1555309": {
       "job_no": "1555309",
@@ -6143,6 +6231,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-18"
+    },
+    "1555564": {
+      "job_no": "1555564",
+      "school_raw": "Ripplebrook Primary School",
+      "position": "Classroom Teacher",
+      "classification": "CLASS",
+      "role_group": "teaching",
+      "first_seen": "2026-12-22"
     },
     "1555577": {
       "job_no": "1555577",
