@@ -6440,6 +6440,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-20"
     },
+    "1556176": {
+      "job_no": "1556176",
+      "school_raw": "Edgars Creek Secondary College",
+      "position": "Leading Teacher - Year 10 Discovery",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-23"
+    },
     "1556179": {
       "job_no": "1556179",
       "school_raw": "Greenvale Secondary College",
@@ -6520,6 +6528,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-08"
     },
+    "1556571": {
+      "job_no": "1556571",
+      "school_raw": "Cobden Primary School",
+      "position": "Graduate Teacher Program",
+      "classification": "GRD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-23"
+    },
     "1556630": {
       "job_no": "1556630",
       "school_raw": "Greenhills Primary School",
@@ -6527,6 +6543,14 @@
       "classification": "ES1-2",
       "role_group": "education_support",
       "first_seen": "2026-12-10"
+    },
+    "1556650": {
+      "job_no": "1556650",
+      "school_raw": "Kyneton High School",
+      "position": "Student Health and Wellbeing - Other",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-23"
     },
     "1556681": {
       "job_no": "1556681",
