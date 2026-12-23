@@ -4768,6 +4768,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-04"
     },
+    "1552547": {
+      "job_no": "1552547",
+      "school_raw": "People and Initiatives",
+      "position": "Senior Project Officer",
+      "classification": "ES1-4",
+      "role_group": "education_support",
+      "first_seen": "2026-12-24"
+    },
     "1552556": {
       "job_no": "1552556",
       "school_raw": "Gleneagles Secondary College",
@@ -5632,6 +5640,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-13"
     },
+    "1554020": {
+      "job_no": "1554020",
+      "school_raw": "Miners Rest Primary School",
+      "position": "Reception & School Administration ( 2 year fixed term)",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-24"
+    },
     "1554029": {
       "job_no": "1554029",
       "school_raw": "Rosedale Primary School",
@@ -6056,6 +6072,14 @@
       "role_group": "education_support",
       "first_seen": "2026-11-28"
     },
+    "1554922": {
+      "job_no": "1554922",
+      "school_raw": "Ararat Primary School",
+      "position": "Principal-Range 3",
+      "classification": "PR-3",
+      "role_group": "leadership",
+      "first_seen": "2026-12-24"
+    },
     "1554925": {
       "job_no": "1554925",
       "school_raw": "Mickleham Secondary College",
@@ -6456,6 +6480,14 @@
       "role_group": "teaching",
       "first_seen": "2026-12-18"
     },
+    "1556187": {
+      "job_no": "1556187",
+      "school_raw": "Craigieburn Secondary College",
+      "position": "Pedagogy for Engagement (Year 11) Leading Teacher",
+      "classification": "LEAD",
+      "role_group": "teaching",
+      "first_seen": "2026-12-24"
+    },
     "1556239": {
       "job_no": "1556239",
       "school_raw": "Brinbeal Secondary College",
@@ -6552,6 +6584,14 @@
       "role_group": "education_support",
       "first_seen": "2026-12-23"
     },
+    "1556663": {
+      "job_no": "1556663",
+      "school_raw": "Wilmot Road PS Shepparton",
+      "position": "Student Welfare Support",
+      "classification": "ES1-3",
+      "role_group": "education_support",
+      "first_seen": "2026-12-24"
+    },
     "1556681": {
       "job_no": "1556681",
       "school_raw": "Swan Reach Primary School",
@@ -6599,6 +6639,14 @@
       "classification": "CLASS",
       "role_group": "teaching",
       "first_seen": "2026-12-20"
+    },
+    "1558264": {
+      "job_no": "1558264",
+      "school_raw": "Albion Primary School",
+      "position": "Integration Aide",
+      "classification": "ES1-2",
+      "role_group": "education_support",
+      "first_seen": "2026-12-24"
     }
   }
 }
